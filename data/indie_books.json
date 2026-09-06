@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-09-06T08:02:53.844764+09:00",
-  "today": "2026-09-06",
+  "updated_at": "2026-09-07T08:02:57.396309+09:00",
+  "today": "2026-09-07",
   "books": [
     {
       "title": "나비꿈 · 하호하호",
@@ -1290,6 +1290,24 @@
       "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%9D%8C%EC%95%85%EC%A7%91"
     },
     {
+      "title": "2026년 8월 사적인 베스트",
+      "store": "사적인서점",
+      "section": "사적인 베스트·추천",
+      "store_link": "https://www.sajeokin-bookshop.com/product/2026년-8월-사적인-베스트/3030/category/42/display/1/",
+      "store_cover": "https://www.sajeokin-bookshop.com/web/product/medium/202609/6c9e4fdecf0b4aa5fc3344df46a9b0fa.jpg",
+      "cover": "https://www.sajeokin-bookshop.com/web/product/medium/202609/6c9e4fdecf0b4aa5fc3344df46a9b0fa.jpg",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=2026%EB%85%84%208%EC%9B%94%20%EC%82%AC%EC%A0%81%EC%9D%B8%20%EB%B2%A0%EC%8A%A4%ED%8A%B8"
+    },
+    {
+      "title": "장태준님 개인결제창입니다",
+      "store": "사적인서점",
+      "section": "사적인 베스트·추천",
+      "store_link": "https://www.sajeokin-bookshop.com/product/장태준님-개인결제창입니다/3027/category/42/display/1/",
+      "store_cover": "https://www.sajeokin-bookshop.com/web/product/medium/202609/aeebc675557ab7caad2e083909fa274e.jpg",
+      "cover": "https://www.sajeokin-bookshop.com/web/product/medium/202609/aeebc675557ab7caad2e083909fa274e.jpg",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%9E%A5%ED%83%9C%EC%A4%80%EB%8B%98%20%EA%B0%9C%EC%9D%B8%EA%B2%B0%EC%A0%9C%EC%B0%BD%EC%9E%85%EB%8B%88%EB%8B%A4"
+    },
+    {
       "title": "김애란, 『잊기 좋은 이름』(개정판)",
       "store": "사적인서점",
       "section": "사적인 베스트·추천",
@@ -1522,24 +1540,6 @@
       "store_cover": "https://www.sajeokin-bookshop.com/web/product/medium/202602/d21e4a3513a6fd852a536b1865b8ad4e.jpg",
       "cover": "https://www.sajeokin-bookshop.com/web/product/medium/202602/d21e4a3513a6fd852a536b1865b8ad4e.jpg",
       "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%8A%88%ED%85%8C%ED%8C%90%20%ED%81%B4%EB%9D%BC%EC%9D%B8%28%EC%A7%80%EC%9D%80%EC%9D%B4%29%2C%20%EC%9C%A0%EC%98%81%EB%AF%B8%28%EC%98%AE%EA%B8%B4%EC%9D%B4%29%E3%80%8E%EB%87%8C%EB%8A%94%20%EC%96%B4%EB%96%BB%EA%B2%8C%20%EB%B3%80%ED%99%94%EB%A5%BC%20%EA%B1%B0%EB%B6%80%ED%95%98%EB%8A%94%EA%B0%80%E3%80%8F"
-    },
-    {
-      "title": "박민규, 『죽은 왕녀를 위한 파반느』(양장 특별판)",
-      "store": "사적인서점",
-      "section": "사적인 베스트·추천",
-      "store_link": "https://www.sajeokin-bookshop.com/product/박민규-죽은-왕녀를-위한-파반느양장-특별판/2988/category/42/display/1/",
-      "store_cover": "https://www.sajeokin-bookshop.com/web/product/medium/202602/6e4cf76768815197a59511ee847646d3.jpg",
-      "cover": "https://www.sajeokin-bookshop.com/web/product/medium/202602/6e4cf76768815197a59511ee847646d3.jpg",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EB%B0%95%EB%AF%BC%EA%B7%9C%2C%20%E3%80%8E%EC%A3%BD%EC%9D%80%20%EC%99%95%EB%85%80%EB%A5%BC%20%EC%9C%84%ED%95%9C%20%ED%8C%8C%EB%B0%98%EB%8A%90%E3%80%8F%28%EC%96%91%EC%9E%A5%20%ED%8A%B9%EB%B3%84%ED%8C%90%29"
-    },
-    {
-      "title": "김규림, 『소비예찬』",
-      "store": "사적인서점",
-      "section": "사적인 베스트·추천",
-      "store_link": "https://www.sajeokin-bookshop.com/product/김규림-소비예찬/2987/category/42/display/1/",
-      "store_cover": "https://www.sajeokin-bookshop.com/web/product/medium/202602/1577af3b95b5a3f31fd6eeda4082a534.jpg",
-      "cover": "https://www.sajeokin-bookshop.com/web/product/medium/202602/1577af3b95b5a3f31fd6eeda4082a534.jpg",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EA%B9%80%EA%B7%9C%EB%A6%BC%2C%20%E3%80%8E%EC%86%8C%EB%B9%84%EC%98%88%EC%B0%AC%E3%80%8F"
     },
     {
       "title": "[재입고] 점(占) : 아시아, 참여, 예술",
@@ -2072,6 +2072,19 @@
       "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EA%B3%A0%EC%96%91%EC%9D%B4%EC%9D%98%20%EB%85%B8%EB%9E%98"
     },
     {
+      "title": "과수원을 지나며",
+      "store": "땡스북스",
+      "section": "땡스, 페이퍼!",
+      "publisher": "",
+      "author": "필리프 자코테, 류재화 역",
+      "paper_no": "656",
+      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/tp-2026/",
+      "store_cover": "",
+      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791161111636.jpg",
+      "buy_link": "https://product.kyobobook.co.kr/detail/S000220923364",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EA%B3%BC%EC%88%98%EC%9B%90%EC%9D%84%20%EC%A7%80%EB%82%98%EB%A9%B0"
+    },
+    {
       "title": "나만 아는 단어",
       "store": "땡스북스",
       "section": "땡스, 페이퍼!",
@@ -2252,28 +2265,15 @@
       "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791199312784.jpg",
       "buy_link": "https://product.kyobobook.co.kr/detail/S000219545349",
       "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%88%98%EC%83%81%ED%95%A0%20%EB%A7%8C%ED%81%BC%20%EC%99%84%EB%B2%BD%ED%95%9C%20%EA%B2%B0%ED%98%BC%EC%8B%9D"
-    },
-    {
-      "title": "허공에 안착하기",
-      "store": "땡스북스",
-      "section": "땡스, 페이퍼!",
-      "publisher": "",
-      "author": "이예은",
-      "paper_no": "634",
-      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/tp-2026/",
-      "store_cover": "",
-      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791166893933.jpg",
-      "buy_link": "https://product.kyobobook.co.kr/detail/S000219115609",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%ED%97%88%EA%B3%B5%EC%97%90%20%EC%95%88%EC%B0%A9%ED%95%98%EA%B8%B0"
     }
   ],
   "errors": [],
   "total": 236,
   "stores_attempted": [
     "소심한책방",
+    "유어마인드",
     "사적인서점",
     "북앤스페이스",
-    "유어마인드",
     "고요서사"
   ]
 }
