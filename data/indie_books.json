@@ -1,7 +1,70 @@
 {
-  "updated_at": "2026-09-07T08:02:57.396309+09:00",
-  "today": "2026-09-07",
+  "updated_at": "2026-10-08T08:02:08.237957+09:00",
+  "today": "2026-10-08",
   "books": [
+    {
+      "title": "Are you awake? · 이하여백",
+      "store": "유어마인드",
+      "section": "BOOKS",
+      "store_link": "https://www.your-mind.com/product/are-you-awake-·-이하여백/6197/category/27/display/1/",
+      "store_cover": "https://www.your-mind.com/web/product/big/202610/6679fa92b0cbc2a12f2f1a252c096de1.png",
+      "cover": "https://www.your-mind.com/web/product/big/202610/6679fa92b0cbc2a12f2f1a252c096de1.png",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=Are%20you%20awake%3F%20%C2%B7%20%EC%9D%B4%ED%95%98%EC%97%AC%EB%B0%B1"
+    },
+    {
+      "title": "『OLD FUTURE 구미래 舊未來: 막사발부터 501까지』 · 김정열",
+      "store": "유어마인드",
+      "section": "BOOKS",
+      "store_link": "https://www.your-mind.com/product/old-future-구미래-舊未來-막사발부터-501까지-·-김정열/6195/category/27/display/1/",
+      "store_cover": "https://www.your-mind.com/web/product/big/202610/1580bad684d59730be6a2781dd87ff8c.png",
+      "cover": "https://www.your-mind.com/web/product/big/202610/1580bad684d59730be6a2781dd87ff8c.png",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%E3%80%8EOLD%20FUTURE%20%EA%B5%AC%EB%AF%B8%EB%9E%98%20%E8%88%8A%E6%9C%AA%E4%BE%86%3A%20%EB%A7%89%EC%82%AC%EB%B0%9C%EB%B6%80%ED%84%B0%20501%EA%B9%8C%EC%A7%80%E3%80%8F%20%C2%B7%20%EA%B9%80%EC%A0%95%EC%97%B4"
+    },
+    {
+      "title": "『계절 안부 – 6월의 편지』: 여름의 첫 입 · 조얀들",
+      "store": "유어마인드",
+      "section": "BOOKS",
+      "store_link": "https://www.your-mind.com/product/계절-안부-6월의-편지-여름의-첫-입-·-조얀들/6194/category/27/display/1/",
+      "store_cover": "https://www.your-mind.com/web/product/big/202610/e2e694d3422bb4aa7fac0cc4cf0e1b89.png",
+      "cover": "https://www.your-mind.com/web/product/big/202610/e2e694d3422bb4aa7fac0cc4cf0e1b89.png",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%E3%80%8E%EA%B3%84%EC%A0%88%20%EC%95%88%EB%B6%80%20%E2%80%93%206%EC%9B%94%EC%9D%98%20%ED%8E%B8%EC%A7%80%E3%80%8F%3A%20%EC%97%AC%EB%A6%84%EC%9D%98%20%EC%B2%AB%20%EC%9E%85%20%C2%B7%20%EC%A1%B0%EC%96%80%EB%93%A4"
+    },
+    {
+      "title": "『계절 안부 – 5월의 편지』: 하얀 꽃 수집가 · 조얀들",
+      "store": "유어마인드",
+      "section": "BOOKS",
+      "store_link": "https://www.your-mind.com/product/계절-안부-5월의-편지-하얀-꽃-수집가-·-조얀들/6193/category/27/display/1/",
+      "store_cover": "https://www.your-mind.com/web/product/big/202610/f08907b650fcb3cd0ad606c06479c95a.png",
+      "cover": "https://www.your-mind.com/web/product/big/202610/f08907b650fcb3cd0ad606c06479c95a.png",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%E3%80%8E%EA%B3%84%EC%A0%88%20%EC%95%88%EB%B6%80%20%E2%80%93%205%EC%9B%94%EC%9D%98%20%ED%8E%B8%EC%A7%80%E3%80%8F%3A%20%ED%95%98%EC%96%80%20%EA%BD%83%20%EC%88%98%EC%A7%91%EA%B0%80%20%C2%B7%20%EC%A1%B0%EC%96%80%EB%93%A4"
+    },
+    {
+      "title": "목덜미 Nape · 토비아스 무드(Tobias Mud), 후와 다이치(不破大睦)",
+      "store": "유어마인드",
+      "section": "BOOKS",
+      "store_link": "https://www.your-mind.com/product/목덜미-nape-·-토비아스-무드tobias-mud-후와-다이치不破大睦/6189/category/27/display/1/",
+      "store_cover": "https://www.your-mind.com/web/product/big/202609/c5634161e56ad2d5065911b23236719f.png",
+      "cover": "https://www.your-mind.com/web/product/big/202609/c5634161e56ad2d5065911b23236719f.png",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EB%AA%A9%EB%8D%9C%EB%AF%B8%20Nape%20%C2%B7%20%ED%86%A0%EB%B9%84%EC%95%84%EC%8A%A4%20%EB%AC%B4%EB%93%9C%28Tobias%20Mud%29%2C%20%ED%9B%84%EC%99%80%20%EB%8B%A4%EC%9D%B4%EC%B9%98%28%E4%B8%8D%E7%A0%B4%E5%A4%A7%E7%9D%A6%29"
+    },
+    {
+      "title": "원한다면 허구로 읽어도 좋아 · 강민선",
+      "store": "유어마인드",
+      "section": "BOOKS",
+      "store_link": "https://www.your-mind.com/product/원한다면-허구로-읽어도-좋아-·-강민선/6187/category/27/display/1/",
+      "store_cover": "https://www.your-mind.com/web/product/big/202609/b0bc2622af0ad363685ac23066b2d568.png",
+      "cover": "https://www.your-mind.com/web/product/big/202609/b0bc2622af0ad363685ac23066b2d568.png",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%9B%90%ED%95%9C%EB%8B%A4%EB%A9%B4%20%ED%97%88%EA%B5%AC%EB%A1%9C%20%EC%9D%BD%EC%96%B4%EB%8F%84%20%EC%A2%8B%EC%95%84%20%C2%B7%20%EA%B0%95%EB%AF%BC%EC%84%A0"
+    },
+    {
+      "title": "편지 베를린 Briefe Berlin special edition · 박진, 홍예린",
+      "store": "유어마인드",
+      "section": "BOOKS",
+      "store_link": "https://www.your-mind.com/product/편지-베를린-briefe-berlin-special-edition-·-박진-홍예린/6186/category/27/display/1/",
+      "store_cover": "https://www.your-mind.com/web/product/big/202609/0e2e9a9ee82f34fb78632ea11ac106ec.png",
+      "cover": "https://www.your-mind.com/web/product/big/202609/0e2e9a9ee82f34fb78632ea11ac106ec.png",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%ED%8E%B8%EC%A7%80%20%EB%B2%A0%EB%A5%BC%EB%A6%B0%20Briefe%20Berlin%20special%20edition%20%C2%B7%20%EB%B0%95%EC%A7%84%2C%20%ED%99%8D%EC%98%88%EB%A6%B0"
+    },
     {
       "title": "나비꿈 · 하호하호",
       "store": "유어마인드",
@@ -111,22 +174,13 @@
       "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%A7%A4%EC%AD%88%EB%A7%8C%ED%99%941%20%C2%B7%20%EC%83%88%EC%86%90"
     },
     {
-      "title": "[5차 입고] 여름조각집 · 파과",
+      "title": "[6차 입고] 여름조각집 · 파과",
       "store": "유어마인드",
       "section": "BOOKS",
-      "store_link": "https://www.your-mind.com/product/5차-입고-여름조각집-·-파과/6164/category/27/display/1/",
+      "store_link": "https://www.your-mind.com/product/6차-입고-여름조각집-·-파과/6164/category/27/display/1/",
       "store_cover": "https://www.your-mind.com/web/product/big/202608/a524ffc1d54352f66da28e66218c85ef.png",
       "cover": "https://www.your-mind.com/web/product/big/202608/a524ffc1d54352f66da28e66218c85ef.png",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%5B5%EC%B0%A8%20%EC%9E%85%EA%B3%A0%5D%20%EC%97%AC%EB%A6%84%EC%A1%B0%EA%B0%81%EC%A7%91%20%C2%B7%20%ED%8C%8C%EA%B3%BC"
-    },
-    {
-      "title": "Patterns · 강유라",
-      "store": "유어마인드",
-      "section": "BOOKS",
-      "store_link": "https://www.your-mind.com/product/patterns-·-강유라/6163/category/27/display/1/",
-      "store_cover": "https://www.your-mind.com/web/product/big/202607/a253312ab81f13e9c3a7fc9740d73ab9.png",
-      "cover": "https://www.your-mind.com/web/product/big/202607/a253312ab81f13e9c3a7fc9740d73ab9.png",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=Patterns%20%C2%B7%20%EA%B0%95%EC%9C%A0%EB%9D%BC"
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%5B6%EC%B0%A8%20%EC%9E%85%EA%B3%A0%5D%20%EC%97%AC%EB%A6%84%EC%A1%B0%EA%B0%81%EC%A7%91%20%C2%B7%20%ED%8C%8C%EA%B3%BC"
     },
     {
       "title": "미세 조정 · 김대웅, 조효준, 강유라",
@@ -138,13 +192,13 @@
       "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EB%AF%B8%EC%84%B8%20%EC%A1%B0%EC%A0%95%20%C2%B7%20%EA%B9%80%EB%8C%80%EC%9B%85%2C%20%EC%A1%B0%ED%9A%A8%EC%A4%80%2C%20%EA%B0%95%EC%9C%A0%EB%9D%BC"
     },
     {
-      "title": "돌고래 지망생 · 안유진",
+      "title": "[재입고] 돌고래 지망생 · 안유진",
       "store": "유어마인드",
       "section": "BOOKS",
-      "store_link": "https://www.your-mind.com/product/돌고래-지망생-·-안유진/6160/category/27/display/1/",
+      "store_link": "https://www.your-mind.com/product/재입고-돌고래-지망생-·-안유진/6160/category/27/display/1/",
       "store_cover": "https://www.your-mind.com/web/product/big/202607/39541cb05d9e88b1543e34049e579608.png",
       "cover": "https://www.your-mind.com/web/product/big/202607/39541cb05d9e88b1543e34049e579608.png",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EB%8F%8C%EA%B3%A0%EB%9E%98%20%EC%A7%80%EB%A7%9D%EC%83%9D%20%C2%B7%20%EC%95%88%EC%9C%A0%EC%A7%84"
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%5B%EC%9E%AC%EC%9E%85%EA%B3%A0%5D%20%EB%8F%8C%EA%B3%A0%EB%9E%98%20%EC%A7%80%EB%A7%9D%EC%83%9D%20%C2%B7%20%EC%95%88%EC%9C%A0%EC%A7%84"
     },
     {
       "title": "거북복과 물떼새 머리뼈의 대화 · 모습",
@@ -165,31 +219,13 @@
       "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%83%B4%ED%8E%98%EC%9D%B8%20%EC%8A%88%ED%8D%BC%EB%85%B8%EB%B0%94%3A%20%EC%A1%B0%EC%9E%AC%EC%97%B0%20%EB%A7%8C%ED%99%94%EC%A7%91%20%C2%B7%20%EC%A1%B0%EC%9E%AC%EC%97%B0"
     },
     {
-      "title": "Called Pieces · COM",
+      "title": "[재입고] Called Pieces · COM",
       "store": "유어마인드",
       "section": "BOOKS",
-      "store_link": "https://www.your-mind.com/product/called-pieces-·-com/6151/category/27/display/1/",
+      "store_link": "https://www.your-mind.com/product/재입고-called-pieces-·-com/6151/category/27/display/1/",
       "store_cover": "https://www.your-mind.com/web/product/big/202607/70ba9ef21e24caa60f1bdc20fa2c3f60.png",
       "cover": "https://www.your-mind.com/web/product/big/202607/70ba9ef21e24caa60f1bdc20fa2c3f60.png",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=Called%20Pieces%20%C2%B7%20COM"
-    },
-    {
-      "title": "[재입고] 광주에 가면 · 문진희",
-      "store": "유어마인드",
-      "section": "BOOKS",
-      "store_link": "https://www.your-mind.com/product/재입고-광주에-가면-·-문진희/6149/category/27/display/1/",
-      "store_cover": "https://www.your-mind.com/web/product/big/202606/b268b3959d10f416ecfde81a3cb3c931.png",
-      "cover": "https://www.your-mind.com/web/product/big/202606/b268b3959d10f416ecfde81a3cb3c931.png",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%5B%EC%9E%AC%EC%9E%85%EA%B3%A0%5D%20%EA%B4%91%EC%A3%BC%EC%97%90%20%EA%B0%80%EB%A9%B4%20%C2%B7%20%EB%AC%B8%EC%A7%84%ED%9D%AC"
-    },
-    {
-      "title": "[5차 입고] 꽃점 (Floral Fortune) · 희다가든",
-      "store": "유어마인드",
-      "section": "BOOKS",
-      "store_link": "https://www.your-mind.com/product/5차-입고-꽃점-floral-fortune-·-희다가든/6147/category/27/display/1/",
-      "store_cover": "https://www.your-mind.com/web/product/big/202606/4e6f1f1d9018822d796ec3d49092bd60.png",
-      "cover": "https://www.your-mind.com/web/product/big/202606/4e6f1f1d9018822d796ec3d49092bd60.png",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%5B5%EC%B0%A8%20%EC%9E%85%EA%B3%A0%5D%20%EA%BD%83%EC%A0%90%20%28Floral%20Fortune%29%20%C2%B7%20%ED%9D%AC%EB%8B%A4%EA%B0%80%EB%93%A0"
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%5B%EC%9E%AC%EC%9E%85%EA%B3%A0%5D%20Called%20Pieces%20%C2%B7%20COM"
     },
     {
       "title": "Sunny Bier Klub(Re-Design) · 이하여백",
@@ -201,13 +237,22 @@
       "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=Sunny%20Bier%20Klub%28Re-Design%29%20%C2%B7%20%EC%9D%B4%ED%95%98%EC%97%AC%EB%B0%B1"
     },
     {
-      "title": "[재입고] 색과 형태가 되기 훨씬 전에 · 나가시마 리카코",
+      "title": "[5차 입고] 놀이와 시와 타이포그래피: 오래된 시-놀이 속 자유와 해방의 글자 실험 · 이윤호",
       "store": "유어마인드",
       "section": "BOOKS",
-      "store_link": "https://www.your-mind.com/product/재입고-색과-형태가-되기-훨씬-전에-·-나가시마-리카코/6006/category/27/display/1/",
+      "store_link": "https://www.your-mind.com/product/5차-입고-놀이와-시와-타이포그래피-오래된-시-놀이-속-자유와-해방의-글자-실험-·-이윤호/6008/category/27/display/1/",
+      "store_cover": "https://www.your-mind.com/web/product/big/202605/1ad7975224e74f57e576eb644c7611ca.png",
+      "cover": "https://www.your-mind.com/web/product/big/202605/1ad7975224e74f57e576eb644c7611ca.png",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%5B5%EC%B0%A8%20%EC%9E%85%EA%B3%A0%5D%20%EB%86%80%EC%9D%B4%EC%99%80%20%EC%8B%9C%EC%99%80%20%ED%83%80%EC%9D%B4%ED%8F%AC%EA%B7%B8%EB%9E%98%ED%94%BC%3A%20%EC%98%A4%EB%9E%98%EB%90%9C%20%EC%8B%9C-%EB%86%80%EC%9D%B4%20%EC%86%8D%20%EC%9E%90%EC%9C%A0%EC%99%80%20%ED%95%B4%EB%B0%A9%EC%9D%98%20%EA%B8%80%EC%9E%90%20%EC%8B%A4%ED%97%98%20%C2%B7%20%EC%9D%B4%EC%9C%A4%ED%98%B8"
+    },
+    {
+      "title": "[3차 입고] 색과 형태가 되기 훨씬 전에 · 나가시마 리카코",
+      "store": "유어마인드",
+      "section": "BOOKS",
+      "store_link": "https://www.your-mind.com/product/3차-입고-색과-형태가-되기-훨씬-전에-·-나가시마-리카코/6006/category/27/display/1/",
       "store_cover": "https://www.your-mind.com/web/product/big/202605/8eadded314ab2bf31c9fde7c55545513.png",
       "cover": "https://www.your-mind.com/web/product/big/202605/8eadded314ab2bf31c9fde7c55545513.png",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%5B%EC%9E%AC%EC%9E%85%EA%B3%A0%5D%20%EC%83%89%EA%B3%BC%20%ED%98%95%ED%83%9C%EA%B0%80%20%EB%90%98%EA%B8%B0%20%ED%9B%A8%EC%94%AC%20%EC%A0%84%EC%97%90%20%C2%B7%20%EB%82%98%EA%B0%80%EC%8B%9C%EB%A7%88%20%EB%A6%AC%EC%B9%B4%EC%BD%94"
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%5B3%EC%B0%A8%20%EC%9E%85%EA%B3%A0%5D%20%EC%83%89%EA%B3%BC%20%ED%98%95%ED%83%9C%EA%B0%80%20%EB%90%98%EA%B8%B0%20%ED%9B%A8%EC%94%AC%20%EC%A0%84%EC%97%90%20%C2%B7%20%EB%82%98%EA%B0%80%EC%8B%9C%EB%A7%88%20%EB%A6%AC%EC%B9%B4%EC%BD%94"
     },
     {
       "title": "[3차 입고] 리타의 산책 · 안리타",
@@ -226,51 +271,6 @@
       "store_cover": "https://www.your-mind.com/web/product/big/202605/612d030058ed2f7872d60ac11975651d.png",
       "cover": "https://www.your-mind.com/web/product/big/202605/612d030058ed2f7872d60ac11975651d.png",
       "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%5B4%EC%B0%A8%20%EC%9E%85%EA%B3%A0%5D%20%EB%A6%AC%ED%83%80%EC%9D%98%20%EC%A0%95%EC%9B%90%20%C2%B7%20%EC%95%88%EB%A6%AC%ED%83%80"
-    },
-    {
-      "title": "[4차 입고] 창을 여는 마음 · 안리타",
-      "store": "유어마인드",
-      "section": "BOOKS",
-      "store_link": "https://www.your-mind.com/product/4차-입고-창을-여는-마음-·-안리타/6003/category/27/display/1/",
-      "store_cover": "https://www.your-mind.com/web/product/big/202605/a5882165018b0edd3beb180c2d88441a.png",
-      "cover": "https://www.your-mind.com/web/product/big/202605/a5882165018b0edd3beb180c2d88441a.png",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%5B4%EC%B0%A8%20%EC%9E%85%EA%B3%A0%5D%20%EC%B0%BD%EC%9D%84%20%EC%97%AC%EB%8A%94%20%EB%A7%88%EC%9D%8C%20%C2%B7%20%EC%95%88%EB%A6%AC%ED%83%80"
-    },
-    {
-      "title": "Side Project-콰야 세라믹 작품집 · 콰야",
-      "store": "유어마인드",
-      "section": "BOOKS",
-      "store_link": "https://www.your-mind.com/product/side-project-콰야-세라믹-작품집-·-콰야/5999/category/27/display/1/",
-      "store_cover": "https://www.your-mind.com/web/product/big/202605/2b990cd6332ffd35d6b0326f45d48f65.png",
-      "cover": "https://www.your-mind.com/web/product/big/202605/2b990cd6332ffd35d6b0326f45d48f65.png",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=Side%20Project-%EC%BD%B0%EC%95%BC%20%EC%84%B8%EB%9D%BC%EB%AF%B9%20%EC%9E%91%ED%92%88%EC%A7%91%20%C2%B7%20%EC%BD%B0%EC%95%BC"
-    },
-    {
-      "title": "[3차 입고] Play Pocket · 이지영",
-      "store": "유어마인드",
-      "section": "BOOKS",
-      "store_link": "https://www.your-mind.com/product/3차-입고-play-pocket-·-이지영/5992/category/27/display/1/",
-      "store_cover": "https://www.your-mind.com/web/product/big/202605/29f33d1d6a84b588d2b94c6a0883955c.png",
-      "cover": "https://www.your-mind.com/web/product/big/202605/29f33d1d6a84b588d2b94c6a0883955c.png",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%5B3%EC%B0%A8%20%EC%9E%85%EA%B3%A0%5D%20Play%20Pocket%20%C2%B7%20%EC%9D%B4%EC%A7%80%EC%98%81"
-    },
-    {
-      "title": "[3차 입고] 완벽하지 않아: 에이드리언 토미네 각본집 · 에이드리언 토미네",
-      "store": "유어마인드",
-      "section": "BOOKS",
-      "store_link": "https://www.your-mind.com/product/3차-입고-완벽하지-않아-에이드리언-토미네-각본집-·-에이드리언-토미네/5989/category/27/display/1/",
-      "store_cover": "https://www.your-mind.com/web/product/big/202605/ccacbd73bb0571dabe2253ef86e0ee84.png",
-      "cover": "https://www.your-mind.com/web/product/big/202605/ccacbd73bb0571dabe2253ef86e0ee84.png",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%5B3%EC%B0%A8%20%EC%9E%85%EA%B3%A0%5D%20%EC%99%84%EB%B2%BD%ED%95%98%EC%A7%80%20%EC%95%8A%EC%95%84%3A%20%EC%97%90%EC%9D%B4%EB%93%9C%EB%A6%AC%EC%96%B8%20%ED%86%A0%EB%AF%B8%EB%84%A4%20%EA%B0%81%EB%B3%B8%EC%A7%91%20%C2%B7%20%EC%97%90%EC%9D%B4%EB%93%9C%EB%A6%AC%EC%96%B8%20%ED%86%A0%EB%AF%B8%EB%84%A4"
-    },
-    {
-      "title": "[4차 입고] 멜버른의 커피 · 후루룩",
-      "store": "유어마인드",
-      "section": "BOOKS",
-      "store_link": "https://www.your-mind.com/product/4차-입고-멜버른의-커피-·-후루룩/5986/category/27/display/1/",
-      "store_cover": "https://www.your-mind.com/web/product/big/202605/0ff63f021d986da5bcd721820dda3e4c.png",
-      "cover": "https://www.your-mind.com/web/product/big/202605/0ff63f021d986da5bcd721820dda3e4c.png",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%5B4%EC%B0%A8%20%EC%9E%85%EA%B3%A0%5D%20%EB%A9%9C%EB%B2%84%EB%A5%B8%EC%9D%98%20%EC%BB%A4%ED%94%BC%20%C2%B7%20%ED%9B%84%EB%A3%A8%EB%A3%A9"
     },
     {
       "title": "내 아들의 연인 (만춘서점 특별판)",
@@ -1290,6 +1290,42 @@
       "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%9D%8C%EC%95%85%EC%A7%91"
     },
     {
+      "title": "탐조책방, 『아파트 새 도감 100』(키링 도감)",
+      "store": "사적인서점",
+      "section": "사적인 베스트·추천",
+      "store_link": "https://www.sajeokin-bookshop.com/product/탐조책방-아파트-새-도감-100키링-도감/3036/category/42/display/1/",
+      "store_cover": "https://www.sajeokin-bookshop.com/web/product/medium/202610/5121c19b2c2ddbe856b4f9d1bcb69a78.jpg",
+      "cover": "https://www.sajeokin-bookshop.com/web/product/medium/202610/5121c19b2c2ddbe856b4f9d1bcb69a78.jpg",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%ED%83%90%EC%A1%B0%EC%B1%85%EB%B0%A9%2C%20%E3%80%8E%EC%95%84%ED%8C%8C%ED%8A%B8%20%EC%83%88%20%EB%8F%84%EA%B0%90%20100%E3%80%8F%28%ED%82%A4%EB%A7%81%20%EB%8F%84%EA%B0%90%29"
+    },
+    {
+      "title": "[예약판매]무라카미 하루키(지은이), 홍은주(옮긴이)『가호』[10/23(금) 출고 예정]",
+      "store": "사적인서점",
+      "section": "사적인 베스트·추천",
+      "store_link": "https://www.sajeokin-bookshop.com/product/예약판매무라카미-하루키지은이-홍은주옮긴이-가호1023금-출고-예정/3033/category/42/display/1/",
+      "store_cover": "https://www.sajeokin-bookshop.com/web/product/medium/202610/8739ad0b6a37b17f07de2b26a8eb4a4b.jpg",
+      "cover": "https://www.sajeokin-bookshop.com/web/product/medium/202610/8739ad0b6a37b17f07de2b26a8eb4a4b.jpg",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%5B%EC%98%88%EC%95%BD%ED%8C%90%EB%A7%A4%5D%EB%AC%B4%EB%9D%BC%EC%B9%B4%EB%AF%B8%20%ED%95%98%EB%A3%A8%ED%82%A4%28%EC%A7%80%EC%9D%80%EC%9D%B4%29%2C%20%ED%99%8D%EC%9D%80%EC%A3%BC%28%EC%98%AE%EA%B8%B4%EC%9D%B4%29%E3%80%8E%EA%B0%80%ED%98%B8%E3%80%8F%5B10/23%28%EA%B8%88%29%20%EC%B6%9C%EA%B3%A0%20%EC%98%88%EC%A0%95%5D"
+    },
+    {
+      "title": "안도현(지은이), 휘리(그림)『연어』(한지 에디션)",
+      "store": "사적인서점",
+      "section": "사적인 베스트·추천",
+      "store_link": "https://www.sajeokin-bookshop.com/product/안도현지은이-휘리그림연어한지-에디션/3032/category/42/display/1/",
+      "store_cover": "https://www.sajeokin-bookshop.com/web/product/medium/202609/9bb06d91a17fa93e7dd1ae9947401138.jpg",
+      "cover": "https://www.sajeokin-bookshop.com/web/product/medium/202609/9bb06d91a17fa93e7dd1ae9947401138.jpg",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%95%88%EB%8F%84%ED%98%84%28%EC%A7%80%EC%9D%80%EC%9D%B4%29%2C%20%ED%9C%98%EB%A6%AC%28%EA%B7%B8%EB%A6%BC%29%E3%80%8E%EC%97%B0%EC%96%B4%E3%80%8F%28%ED%95%9C%EC%A7%80%20%EC%97%90%EB%94%94%EC%85%98%29"
+    },
+    {
+      "title": "김연수,『눈 내리는 삼일포』",
+      "store": "사적인서점",
+      "section": "사적인 베스트·추천",
+      "store_link": "https://www.sajeokin-bookshop.com/product/김연수눈-내리는-삼일포/3031/category/42/display/1/",
+      "store_cover": "https://www.sajeokin-bookshop.com/web/product/medium/202609/26ea4e4e47ce15727b5e73c36b906e8c.jpg",
+      "cover": "https://www.sajeokin-bookshop.com/web/product/medium/202609/26ea4e4e47ce15727b5e73c36b906e8c.jpg",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EA%B9%80%EC%97%B0%EC%88%98%2C%E3%80%8E%EB%88%88%20%EB%82%B4%EB%A6%AC%EB%8A%94%20%EC%82%BC%EC%9D%BC%ED%8F%AC%E3%80%8F"
+    },
+    {
       "title": "2026년 8월 사적인 베스트",
       "store": "사적인서점",
       "section": "사적인 베스트·추천",
@@ -1425,13 +1461,13 @@
       "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EB%B3%80%EC%98%81%EA%B7%BC%2C%20%E3%80%8E%EB%82%AE%EA%B2%8C%20%ED%9D%90%EB%A5%B4%EB%8A%94%E3%80%8F%28%EC%B9%9C%ED%95%84%20%EC%82%AC%EC%9D%B8%EB%B3%B8%29Dear%20%EA%B7%B8%EB%A6%BC%EC%B1%85"
     },
     {
-      "title": "정대건, 『GV 빌런 고태경』(친필 사인본)",
+      "title": "정대건, 『GV 빌런 고태경』",
       "store": "사적인서점",
       "section": "사적인 베스트·추천",
-      "store_link": "https://www.sajeokin-bookshop.com/product/정대건-gv-빌런-고태경친필-사인본/3001/category/42/display/1/",
+      "store_link": "https://www.sajeokin-bookshop.com/product/정대건-gv-빌런-고태경/3001/category/42/display/1/",
       "store_cover": "https://www.sajeokin-bookshop.com/web/product/medium/202605/1caffcb620e7e4b0fd81e5a3041140aa.jpg",
       "cover": "https://www.sajeokin-bookshop.com/web/product/medium/202605/1caffcb620e7e4b0fd81e5a3041140aa.jpg",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%A0%95%EB%8C%80%EA%B1%B4%2C%20%E3%80%8EGV%20%EB%B9%8C%EB%9F%B0%20%EA%B3%A0%ED%83%9C%EA%B2%BD%E3%80%8F%28%EC%B9%9C%ED%95%84%20%EC%82%AC%EC%9D%B8%EB%B3%B8%29"
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%A0%95%EB%8C%80%EA%B1%B4%2C%20%E3%80%8EGV%20%EB%B9%8C%EB%9F%B0%20%EA%B3%A0%ED%83%9C%EA%B2%BD%E3%80%8F"
     },
     {
       "title": "아침달 편집부, 『여름어 사전』(리커버)(동네서점 에디션)",
@@ -1506,42 +1542,6 @@
       "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%5B%EA%B9%80%EC%8A%B9%EC%97%B0%5D%20%E3%80%8E%EB%8C%80%EB%A6%AC%EB%8F%85%EC%84%9C%EA%B2%AC%E3%80%8F%20%EC%97%BD%EC%84%9C%283%EC%A2%85%29"
     },
     {
-      "title": "[김승연] 마이 비 데이 MY B DAY 엽서",
-      "store": "사적인서점",
-      "section": "사적인 베스트·추천",
-      "store_link": "https://www.sajeokin-bookshop.com/product/김승연-마이-비-데이-my-b-day-엽서/2992/category/42/display/1/",
-      "store_cover": "https://www.sajeokin-bookshop.com/web/product/medium/202603/5079bed294c97787d8d73d88426d11e6.webp",
-      "cover": "https://www.sajeokin-bookshop.com/web/product/medium/202603/5079bed294c97787d8d73d88426d11e6.webp",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%5B%EA%B9%80%EC%8A%B9%EC%97%B0%5D%20%EB%A7%88%EC%9D%B4%20%EB%B9%84%20%EB%8D%B0%EC%9D%B4%20MY%20B%20DAY%20%EC%97%BD%EC%84%9C"
-    },
-    {
-      "title": "김성우, 『인공지능은 나의 읽기-쓰기를 어떻게 바꿀까』",
-      "store": "사적인서점",
-      "section": "사적인 베스트·추천",
-      "store_link": "https://www.sajeokin-bookshop.com/product/김성우-인공지능은-나의-읽기-쓰기를-어떻게-바꿀까/2991/category/42/display/1/",
-      "store_cover": "https://www.sajeokin-bookshop.com/web/product/medium/202603/afc8e68dc1ac158a7068757c58c48294.jpg",
-      "cover": "https://www.sajeokin-bookshop.com/web/product/medium/202603/afc8e68dc1ac158a7068757c58c48294.jpg",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EA%B9%80%EC%84%B1%EC%9A%B0%2C%20%E3%80%8E%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EC%9D%80%20%EB%82%98%EC%9D%98%20%EC%9D%BD%EA%B8%B0-%EC%93%B0%EA%B8%B0%EB%A5%BC%20%EC%96%B4%EB%96%BB%EA%B2%8C%20%EB%B0%94%EA%BF%80%EA%B9%8C%E3%80%8F"
-    },
-    {
-      "title": "대니얼 R. 브룩스, 살바토레 J. 에이고스타(지은이), 장혜인(옮긴이)『완벽하지 않은 것이 살아남는다』",
-      "store": "사적인서점",
-      "section": "사적인 베스트·추천",
-      "store_link": "https://www.sajeokin-bookshop.com/product/대니얼-r-브룩스-살바토레-j-에이고스타지은이-장혜인옮긴이완벽하지-않은-것이-살아남는다/2990/category/42/display/1/",
-      "store_cover": "https://www.sajeokin-bookshop.com/web/product/medium/202602/54156d2abfc51486b05c94acf1094f9c.jpg",
-      "cover": "https://www.sajeokin-bookshop.com/web/product/medium/202602/54156d2abfc51486b05c94acf1094f9c.jpg",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EB%8C%80%EB%8B%88%EC%96%BC%20R.%20%EB%B8%8C%EB%A3%A9%EC%8A%A4%2C%20%EC%82%B4%EB%B0%94%ED%86%A0%EB%A0%88%20J.%20%EC%97%90%EC%9D%B4%EA%B3%A0%EC%8A%A4%ED%83%80%28%EC%A7%80%EC%9D%80%EC%9D%B4%29%2C%20%EC%9E%A5%ED%98%9C%EC%9D%B8%28%EC%98%AE%EA%B8%B4%EC%9D%B4%29%E3%80%8E%EC%99%84%EB%B2%BD%ED%95%98%EC%A7%80%20%EC%95%8A%EC%9D%80%20%EA%B2%83%EC%9D%B4%20%EC%82%B4%EC%95%84%EB%82%A8%EB%8A%94%EB%8B%A4%E3%80%8F"
-    },
-    {
-      "title": "슈테판 클라인(지은이), 유영미(옮긴이)『뇌는 어떻게 변화를 거부하는가』",
-      "store": "사적인서점",
-      "section": "사적인 베스트·추천",
-      "store_link": "https://www.sajeokin-bookshop.com/product/슈테판-클라인지은이-유영미옮긴이뇌는-어떻게-변화를-거부하는가/2989/category/42/display/1/",
-      "store_cover": "https://www.sajeokin-bookshop.com/web/product/medium/202602/d21e4a3513a6fd852a536b1865b8ad4e.jpg",
-      "cover": "https://www.sajeokin-bookshop.com/web/product/medium/202602/d21e4a3513a6fd852a536b1865b8ad4e.jpg",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%8A%88%ED%85%8C%ED%8C%90%20%ED%81%B4%EB%9D%BC%EC%9D%B8%28%EC%A7%80%EC%9D%80%EC%9D%B4%29%2C%20%EC%9C%A0%EC%98%81%EB%AF%B8%28%EC%98%AE%EA%B8%B4%EC%9D%B4%29%E3%80%8E%EB%87%8C%EB%8A%94%20%EC%96%B4%EB%96%BB%EA%B2%8C%20%EB%B3%80%ED%99%94%EB%A5%BC%20%EA%B1%B0%EB%B6%80%ED%95%98%EB%8A%94%EA%B0%80%E3%80%8F"
-    },
-    {
       "title": "[재입고] 점(占) : 아시아, 참여, 예술",
       "store": "더북소사이어티",
       "section": "큐레이션",
@@ -1612,15 +1612,6 @@
       "store_cover": "https://cdn-optimized.imweb.me/upload/S2021011413c7a0132b914/602efbbaef2cb.jpg?w=800",
       "cover": "https://cdn-optimized.imweb.me/upload/S2021011413c7a0132b914/602efbbaef2cb.jpg?w=800",
       "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=The%20%5BOther%5D%20/%20%5BSame%20Different%5D%20Vegetable"
-    },
-    {
-      "title": "[5차 입고] Striking! Advertising Matches from Singapore",
-      "store": "더북소사이어티",
-      "section": "큐레이션",
-      "store_link": "https://thebooksociety.org/shop_view/?idx=764",
-      "store_cover": "https://cdn-optimized.imweb.me/upload/S2021011413c7a0132b914/53b556b8afc1e.png?w=800",
-      "cover": "https://cdn-optimized.imweb.me/upload/S2021011413c7a0132b914/53b556b8afc1e.png?w=800",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%5B5%EC%B0%A8%20%EC%9E%85%EA%B3%A0%5D%20Striking%21%20Advertising%20Matches%20from%20Singapore"
     },
     {
       "title": "위키위키위키",
@@ -1812,6 +1803,262 @@
       "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EB%8B%A4%ED%8F%B0%ED%8A%B8%20%EB%82%B4%20%EC%82%AC%EB%9E%91"
     },
     {
+      "title": "KIRTI Vol.1 - Hunter P Deerfield",
+      "store": "더북소사이어티",
+      "section": "큐레이션",
+      "store_link": "https://thebooksociety.org/shop_view/?idx=1305",
+      "store_cover": "https://cdn-optimized.imweb.me/upload/S2021011413c7a0132b914/26f22cd154b0c.jpg?w=800",
+      "cover": "https://cdn-optimized.imweb.me/upload/S2021011413c7a0132b914/26f22cd154b0c.jpg?w=800",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=KIRTI%20Vol.1%20-%20Hunter%20P%20Deerfield"
+    },
+    {
+      "title": "모호한 마음에 이름 붙이기",
+      "store": "땡스북스",
+      "section": "금주의 책",
+      "publisher": "한겨레출판",
+      "author": "노은정",
+      "week": "2026년 9월 28일 ~ 10월 4일",
+      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
+      "store_cover": "",
+      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791172134563.jpg",
+      "buy_link": "https://product.kyobobook.co.kr/detail/S000220663374",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EB%AA%A8%ED%98%B8%ED%95%9C%20%EB%A7%88%EC%9D%8C%EC%97%90%20%EC%9D%B4%EB%A6%84%20%EB%B6%99%EC%9D%B4%EA%B8%B0"
+    },
+    {
+      "title": "모르는 할머니",
+      "store": "땡스북스",
+      "section": "금주의 책",
+      "publisher": "돛과닻",
+      "author": "김보람, 김연재, 김유미, 김윤영, 이재임, 정인혜, 하라",
+      "week": "2026년 9월 28일 ~ 10월 4일",
+      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
+      "store_cover": "",
+      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791198650207.jpg",
+      "buy_link": "https://product.kyobobook.co.kr/detail/S000219853188",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EB%AA%A8%EB%A5%B4%EB%8A%94%20%ED%95%A0%EB%A8%B8%EB%8B%88"
+    },
+    {
+      "title": "늙음의 레슨",
+      "store": "땡스북스",
+      "section": "금주의 책",
+      "publisher": "유유",
+      "author": "우치다 다쓰루, 박동섭 역",
+      "week": "2026년 9월 28일 ~ 10월 4일",
+      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
+      "store_cover": "",
+      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791167701657.jpg",
+      "buy_link": "https://product.kyobobook.co.kr/detail/S000221381530",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EB%8A%99%EC%9D%8C%EC%9D%98%20%EB%A0%88%EC%8A%A8"
+    },
+    {
+      "title": "과수원을 지나며",
+      "store": "땡스북스",
+      "section": "금주의 책",
+      "publisher": "뮤진트리",
+      "author": "필리프 자코테, 류재화 역",
+      "week": "2026년 9월 28일 ~ 10월 4일",
+      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
+      "store_cover": "",
+      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791161111636.jpg",
+      "buy_link": "https://product.kyobobook.co.kr/detail/S000220923364",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EA%B3%BC%EC%88%98%EC%9B%90%EC%9D%84%20%EC%A7%80%EB%82%98%EB%A9%B0"
+    },
+    {
+      "title": "소설 보다 : 가을 2026",
+      "store": "땡스북스",
+      "section": "금주의 책",
+      "publisher": "문학과지성사",
+      "author": "박우연, 윤단, 최미래",
+      "week": "2026년 9월 28일 ~ 10월 4일",
+      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
+      "store_cover": "",
+      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9788932045726.jpg",
+      "buy_link": "https://product.kyobobook.co.kr/detail/S000221191898",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%86%8C%EC%84%A4%20%EB%B3%B4%EB%8B%A4%20%3A%20%EA%B0%80%EC%9D%84%202026"
+    },
+    {
+      "title": "마음의 문제",
+      "store": "땡스북스",
+      "section": "금주의 책",
+      "publisher": "터틀넥프레스",
+      "author": "한수희",
+      "week": "2026년 9월 28일 ~ 10월 4일",
+      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
+      "store_cover": "",
+      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791199349407.jpg",
+      "buy_link": "https://product.kyobobook.co.kr/detail/S000218234837",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EB%A7%88%EC%9D%8C%EC%9D%98%20%EB%AC%B8%EC%A0%9C"
+    },
+    {
+      "title": "무리하지 않는 선에서",
+      "store": "땡스북스",
+      "section": "금주의 책",
+      "publisher": "터틀넥프레스",
+      "author": "한수희",
+      "week": "2026년 9월 28일 ~ 10월 4일",
+      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
+      "store_cover": "",
+      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791199349469.jpg",
+      "buy_link": "https://product.kyobobook.co.kr/detail/S000220276829",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EB%AC%B4%EB%A6%AC%ED%95%98%EC%A7%80%20%EC%95%8A%EB%8A%94%20%EC%84%A0%EC%97%90%EC%84%9C"
+    },
+    {
+      "title": "오늘도 우리는 나선으로 걷는다",
+      "store": "땡스북스",
+      "section": "금주의 책",
+      "publisher": "터틀넥프레스",
+      "author": "한수희",
+      "week": "2026년 9월 28일 ~ 10월 4일",
+      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
+      "store_cover": "",
+      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791198340917.jpg",
+      "buy_link": "https://product.kyobobook.co.kr/detail/S000211600335",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%98%A4%EB%8A%98%EB%8F%84%20%EC%9A%B0%EB%A6%AC%EB%8A%94%20%EB%82%98%EC%84%A0%EC%9C%BC%EB%A1%9C%20%EA%B1%B7%EB%8A%94%EB%8B%A4"
+    },
+    {
+      "title": "이름 없는 것들의 밤",
+      "store": "땡스북스",
+      "section": "금주의 책",
+      "publisher": "현대문학",
+      "author": "정보라",
+      "week": "2026년 9월 28일 ~ 10월 4일",
+      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
+      "store_cover": "",
+      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791167903754.jpg",
+      "buy_link": "https://product.kyobobook.co.kr/detail/S000220525376",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%9D%B4%EB%A6%84%20%EC%97%86%EB%8A%94%20%EA%B2%83%EB%93%A4%EC%9D%98%20%EB%B0%A4"
+    },
+    {
+      "title": "평일",
+      "store": "땡스북스",
+      "section": "금주의 책",
+      "publisher": "1984BOOKS",
+      "author": "이시다 센, 서하나 역",
+      "week": "2026년 9월 28일 ~ 10월 4일",
+      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
+      "store_cover": "",
+      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791190533867.jpg",
+      "buy_link": "https://product.kyobobook.co.kr/detail/S000221383612",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%ED%8F%89%EC%9D%BC"
+    },
+    {
+      "title": "상자인간",
+      "store": "땡스북스",
+      "section": "금주의 책",
+      "publisher": "고트",
+      "author": "아베 코보, 이선윤 역",
+      "week": "2026년 9월 14일 ~ 9월 20일",
+      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
+      "store_cover": "",
+      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791189519841.jpg",
+      "buy_link": "https://product.kyobobook.co.kr/detail/S000221075294",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%83%81%EC%9E%90%EC%9D%B8%EA%B0%84"
+    },
+    {
+      "title": "끝내주는 이야기",
+      "store": "땡스북스",
+      "section": "금주의 책",
+      "publisher": "푸른숲",
+      "author": "김민경(앨리슨 김)",
+      "week": "2026년 9월 14일 ~ 9월 20일",
+      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
+      "store_cover": "",
+      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791172541491.jpg",
+      "buy_link": "https://product.kyobobook.co.kr/detail/S000221228800",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EB%81%9D%EB%82%B4%EC%A3%BC%EB%8A%94%20%EC%9D%B4%EC%95%BC%EA%B8%B0"
+    },
+    {
+      "title": "우리에게도 고양이 같은 잠이 필요하다",
+      "store": "땡스북스",
+      "section": "금주의 책",
+      "publisher": "수오서재",
+      "author": "김남희",
+      "week": "2026년 9월 14일 ~ 9월 20일",
+      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
+      "store_cover": "",
+      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791193238974.jpg",
+      "buy_link": "https://product.kyobobook.co.kr/detail/S000220844413",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%9A%B0%EB%A6%AC%EC%97%90%EA%B2%8C%EB%8F%84%20%EA%B3%A0%EC%96%91%EC%9D%B4%20%EA%B0%99%EC%9D%80%20%EC%9E%A0%EC%9D%B4%20%ED%95%84%EC%9A%94%ED%95%98%EB%8B%A4"
+    },
+    {
+      "title": "당신과 내가 대화할 수 있을까",
+      "store": "땡스북스",
+      "section": "금주의 책",
+      "publisher": "창비",
+      "author": "정희진",
+      "week": "2026년 9월 14일 ~ 9월 20일",
+      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
+      "store_cover": "",
+      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9788936481650.jpg",
+      "buy_link": "https://product.kyobobook.co.kr/detail/S000220938761",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EB%8B%B9%EC%8B%A0%EA%B3%BC%20%EB%82%B4%EA%B0%80%20%EB%8C%80%ED%99%94%ED%95%A0%20%EC%88%98%20%EC%9E%88%EC%9D%84%EA%B9%8C"
+    },
+    {
+      "title": "뭐든 쓴다",
+      "store": "땡스북스",
+      "section": "금주의 책",
+      "publisher": "유어마인드",
+      "author": "조원더",
+      "week": "2026년 8월 31일 ~ 9월 6일",
+      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
+      "store_cover": "",
+      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791176821698.jpg",
+      "buy_link": "https://product.kyobobook.co.kr/detail/S000221178972",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EB%AD%90%EB%93%A0%20%EC%93%B4%EB%8B%A4"
+    },
+    {
+      "title": "그리고 보니 아름다웠지",
+      "store": "땡스북스",
+      "section": "금주의 책",
+      "publisher": "아침달",
+      "author": "재수",
+      "week": "2026년 8월 31일 ~ 9월 6일",
+      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
+      "store_cover": "",
+      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791194324591.jpg",
+      "buy_link": "https://product.kyobobook.co.kr/detail/S000220176899",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EA%B7%B8%EB%A6%AC%EA%B3%A0%20%EB%B3%B4%EB%8B%88%20%EC%95%84%EB%A6%84%EB%8B%A4%EC%9B%A0%EC%A7%80"
+    },
+    {
+      "title": "미디엄 핫: 발열 시대의 이미지",
+      "store": "땡스북스",
+      "section": "금주의 책",
+      "publisher": "워크룸프레스",
+      "author": "히토 슈타이얼, 이계성 역",
+      "week": "2026년 8월 31일 ~ 9월 6일",
+      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
+      "store_cover": "",
+      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791194232384.jpg",
+      "buy_link": "https://product.kyobobook.co.kr/detail/S000220177927",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EB%AF%B8%EB%94%94%EC%97%84%20%ED%95%AB%3A%20%EB%B0%9C%EC%97%B4%20%EC%8B%9C%EB%8C%80%EC%9D%98%20%EC%9D%B4%EB%AF%B8%EC%A7%80"
+    },
+    {
+      "title": "기쁨에도 슬픔에도 아랑곳없이",
+      "store": "땡스북스",
+      "section": "금주의 책",
+      "publisher": "난다",
+      "author": "박준",
+      "week": "2026년 8월 31일 ~ 9월 6일",
+      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
+      "store_cover": "",
+      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791124065785.jpg",
+      "buy_link": "https://product.kyobobook.co.kr/detail/S000221046066",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EA%B8%B0%EC%81%A8%EC%97%90%EB%8F%84%20%EC%8A%AC%ED%94%94%EC%97%90%EB%8F%84%20%EC%95%84%EB%9E%91%EA%B3%B3%EC%97%86%EC%9D%B4"
+    },
+    {
+      "title": "내 손으로, 치앙마이(개정증보판)",
+      "store": "땡스북스",
+      "section": "금주의 책",
+      "publisher": "반비",
+      "author": "이다",
+      "week": "2026년 8월 31일 ~ 9월 6일",
+      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
+      "store_cover": "",
+      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791124336861.jpg",
+      "buy_link": "https://product.kyobobook.co.kr/detail/S000220362733",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EB%82%B4%20%EC%86%90%EC%9C%BC%EB%A1%9C%2C%20%EC%B9%98%EC%95%99%EB%A7%88%EC%9D%B4%28%EA%B0%9C%EC%A0%95%EC%A6%9D%EB%B3%B4%ED%8C%90%29"
+    },
+    {
       "title": "서울 100경",
       "store": "땡스북스",
       "section": "금주의 책",
@@ -1825,251 +2072,30 @@
       "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%84%9C%EC%9A%B8%20100%EA%B2%BD"
     },
     {
-      "title": "아무튼, 사주",
+      "title": "친구는 쓸모없다",
       "store": "땡스북스",
-      "section": "금주의 책",
-      "publisher": "제철소",
-      "author": "정홍칼리",
-      "week": "2026년 8월 24일 ~ 8월 30일",
-      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
+      "section": "땡스, 페이퍼!",
+      "publisher": "",
+      "author": "사노 요코, 이소담 역",
+      "paper_no": "658",
+      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/tp-2026/",
       "store_cover": "",
-      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791188343966.jpg",
-      "buy_link": "https://product.kyobobook.co.kr/detail/S000220860817",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%95%84%EB%AC%B4%ED%8A%BC%2C%20%EC%82%AC%EC%A3%BC"
+      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9788925568836.jpg",
+      "buy_link": "https://product.kyobobook.co.kr/detail/S000220929871",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%B9%9C%EA%B5%AC%EB%8A%94%20%EC%93%B8%EB%AA%A8%EC%97%86%EB%8B%A4"
     },
     {
-      "title": "미디엄 핫: 발열 시대의 이미지",
+      "title": "원한다면 허구로 읽어도 좋아",
       "store": "땡스북스",
-      "section": "금주의 책",
-      "publisher": "워크룸프레스",
-      "author": "히토 슈타이얼, 이계성 역",
-      "week": "2026년 8월 24일 ~ 8월 30일",
-      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
+      "section": "땡스, 페이퍼!",
+      "publisher": "",
+      "author": "강민선",
+      "paper_no": "657",
+      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/tp-2026/",
       "store_cover": "",
-      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791194232384.jpg",
-      "buy_link": "https://product.kyobobook.co.kr/detail/S000220177927",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EB%AF%B8%EB%94%94%EC%97%84%20%ED%95%AB%3A%20%EB%B0%9C%EC%97%B4%20%EC%8B%9C%EB%8C%80%EC%9D%98%20%EC%9D%B4%EB%AF%B8%EC%A7%80"
-    },
-    {
-      "title": "사고외주",
-      "store": "땡스북스",
-      "section": "금주의 책",
-      "publisher": "어크로스",
-      "author": "홍진기",
-      "week": "2026년 8월 24일 ~ 8월 30일",
-      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
-      "store_cover": "",
-      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791167743091.jpg",
-      "buy_link": "https://product.kyobobook.co.kr/detail/S000220293112",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%82%AC%EA%B3%A0%EC%99%B8%EC%A3%BC"
-    },
-    {
-      "title": "그랬다고 적었다(동네서점 에디션)",
-      "store": "땡스북스",
-      "section": "금주의 책",
-      "publisher": "문학동네",
-      "author": "김애란",
-      "week": "2026년 8월 24일 ~ 8월 30일",
-      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
-      "store_cover": "",
-      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791141618575.jpg",
-      "buy_link": "https://product.kyobobook.co.kr/detail/S000220843924",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EA%B7%B8%EB%9E%AC%EB%8B%A4%EA%B3%A0%20%EC%A0%81%EC%97%88%EB%8B%A4%28%EB%8F%99%EB%84%A4%EC%84%9C%EC%A0%90%20%EC%97%90%EB%94%94%EC%85%98%29"
-    },
-    {
-      "title": "자화상",
-      "store": "땡스북스",
-      "section": "금주의 책",
-      "publisher": "은행나무",
-      "author": "에두아르 르베, 정영문 역",
-      "week": "2026년 8월 24일 ~ 8월 30일",
-      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
-      "store_cover": "",
-      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791167376701.jpg",
-      "buy_link": "https://product.kyobobook.co.kr/detail/S000220734627",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%9E%90%ED%99%94%EC%83%81"
-    },
-    {
-      "title": "아주 먼 산책",
-      "store": "땡스북스",
-      "section": "금주의 책",
-      "publisher": "흐름출판",
-      "author": "최수향",
-      "week": "2026년 8월 24일 ~ 8월 30일",
-      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
-      "store_cover": "",
-      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9788965968511.jpg",
-      "buy_link": "https://product.kyobobook.co.kr/detail/S000220783484",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%95%84%EC%A3%BC%20%EB%A8%BC%20%EC%82%B0%EC%B1%85"
-    },
-    {
-      "title": "내 손으로, 치앙마이(개정증보판)",
-      "store": "땡스북스",
-      "section": "금주의 책",
-      "publisher": "반비",
-      "author": "이다",
-      "week": "2026년 8월 24일 ~ 8월 30일",
-      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
-      "store_cover": "",
-      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791124336861.jpg",
-      "buy_link": "https://product.kyobobook.co.kr/detail/S000220362733",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EB%82%B4%20%EC%86%90%EC%9C%BC%EB%A1%9C%2C%20%EC%B9%98%EC%95%99%EB%A7%88%EC%9D%B4%28%EA%B0%9C%EC%A0%95%EC%A6%9D%EB%B3%B4%ED%8C%90%29"
-    },
-    {
-      "title": "울음바다",
-      "store": "땡스북스",
-      "section": "금주의 책",
-      "publisher": "SSE PROJECT",
-      "author": "알레프",
-      "week": "2026년 8월 17일 ~ 8월 23일",
-      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
-      "store_cover": "",
-      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791185695563.jpg",
-      "buy_link": "https://product.kyobobook.co.kr/detail/S000220663870",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%9A%B8%EC%9D%8C%EB%B0%94%EB%8B%A4"
-    },
-    {
-      "title": "잘 우는 사람이 되고 싶어",
-      "store": "땡스북스",
-      "section": "금주의 책",
-      "publisher": "현대문학",
-      "author": "정재율",
-      "week": "2026년 8월 17일 ~ 8월 23일",
-      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
-      "store_cover": "",
-      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791167903723.jpg",
-      "buy_link": "https://product.kyobobook.co.kr/detail/S000220339411",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%9E%98%20%EC%9A%B0%EB%8A%94%20%EC%82%AC%EB%9E%8C%EC%9D%B4%20%EB%90%98%EA%B3%A0%20%EC%8B%B6%EC%96%B4"
-    },
-    {
-      "title": "감정 채굴",
-      "store": "땡스북스",
-      "section": "금주의 책",
-      "publisher": "돌베개",
-      "author": "에바 일루즈, 최지수 역",
-      "week": "2026년 8월 17일 ~ 8월 23일",
-      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
-      "store_cover": "",
-      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791124669020.jpg",
-      "buy_link": "https://product.kyobobook.co.kr/detail/S000220308427",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EA%B0%90%EC%A0%95%20%EC%B1%84%EA%B5%B4"
-    },
-    {
-      "title": "사랑과 안정",
-      "store": "땡스북스",
-      "section": "금주의 책",
-      "publisher": "한겨레출판",
-      "author": "안희제",
-      "week": "2026년 8월 17일 ~ 8월 23일",
-      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
-      "store_cover": "",
-      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791172134624.jpg",
-      "buy_link": "https://product.kyobobook.co.kr/detail/S000220860160",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%82%AC%EB%9E%91%EA%B3%BC%20%EC%95%88%EC%A0%95"
-    },
-    {
-      "title": "여름, 커피",
-      "store": "땡스북스",
-      "section": "금주의 책",
-      "publisher": "디자인이음",
-      "author": "허설, 송한별, 임발",
-      "week": "2026년 8월 10일 ~ 8월 16일",
-      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
-      "store_cover": "",
-      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791192066554.jpg",
-      "buy_link": "https://product.kyobobook.co.kr/detail/S000220440346",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%97%AC%EB%A6%84%2C%20%EC%BB%A4%ED%94%BC"
-    },
-    {
-      "title": "우정에 대답하는 시",
-      "store": "땡스북스",
-      "section": "금주의 책",
-      "publisher": "아침달",
-      "author": "고명재 외 14인",
-      "week": "2026년 8월 10일 ~ 8월 16일",
-      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
-      "store_cover": "",
-      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791194324638.jpg",
-      "buy_link": "https://product.kyobobook.co.kr/detail/S000220226500",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%9A%B0%EC%A0%95%EC%97%90%20%EB%8C%80%EB%8B%B5%ED%95%98%EB%8A%94%20%EC%8B%9C"
-    },
-    {
-      "title": "무리하지 않는 선에서(개정판)",
-      "store": "땡스북스",
-      "section": "금주의 책",
-      "publisher": "터틀넥프레스",
-      "author": "한수희",
-      "week": "2026년 8월 10일 ~ 8월 16일",
-      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
-      "store_cover": "",
-      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791199349469.jpg",
-      "buy_link": "https://product.kyobobook.co.kr/detail/S000220276829",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EB%AC%B4%EB%A6%AC%ED%95%98%EC%A7%80%20%EC%95%8A%EB%8A%94%20%EC%84%A0%EC%97%90%EC%84%9C%28%EA%B0%9C%EC%A0%95%ED%8C%90%29"
-    },
-    {
-      "title": "머릿속 노동은 누가 하는가",
-      "store": "땡스북스",
-      "section": "금주의 책",
-      "publisher": "한겨레출판",
-      "author": "앨리슨 데이밍거, 전경훈 역",
-      "week": "2026년 8월 10일 ~ 8월 16일",
-      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
-      "store_cover": "",
-      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791172134457.jpg",
-      "buy_link": "https://product.kyobobook.co.kr/detail/S000220500033",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EB%A8%B8%EB%A6%BF%EC%86%8D%20%EB%85%B8%EB%8F%99%EC%9D%80%20%EB%88%84%EA%B0%80%20%ED%95%98%EB%8A%94%EA%B0%80"
-    },
-    {
-      "title": "빌어먹을, 차가운 심장(15주년 한정판)",
-      "store": "땡스북스",
-      "section": "금주의 책",
-      "publisher": "문학동네",
-      "author": "허수경",
-      "week": "2026년 8월 10일 ~ 8월 16일",
-      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
-      "store_cover": "",
-      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9788954613804.jpg",
-      "buy_link": "https://product.kyobobook.co.kr/detail/S000000777950",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EB%B9%8C%EC%96%B4%EB%A8%B9%EC%9D%84%2C%20%EC%B0%A8%EA%B0%80%EC%9A%B4%20%EC%8B%AC%EC%9E%A5%2815%EC%A3%BC%EB%85%84%20%ED%95%9C%EC%A0%95%ED%8C%90%29"
-    },
-    {
-      "title": "텅 빈 마음 가진 채로",
-      "store": "땡스북스",
-      "section": "금주의 책",
-      "publisher": "문학과지성사",
-      "author": "김화진",
-      "week": "2026년 8월 3일 ~ 8월 9일",
-      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
-      "store_cover": "",
-      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9788932045573.jpg",
-      "buy_link": "https://product.kyobobook.co.kr/detail/S000220453074",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%ED%85%85%20%EB%B9%88%20%EB%A7%88%EC%9D%8C%20%EA%B0%80%EC%A7%84%20%EC%B1%84%EB%A1%9C"
-    },
-    {
-      "title": "나를 살린 청춘 고전",
-      "store": "땡스북스",
-      "section": "금주의 책",
-      "publisher": "해결책",
-      "author": "정지우",
-      "week": "2026년 8월 3일 ~ 8월 9일",
-      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
-      "store_cover": "",
-      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791191061055.jpg",
-      "buy_link": "https://product.kyobobook.co.kr/detail/S000220110714",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EB%82%98%EB%A5%BC%20%EC%82%B4%EB%A6%B0%20%EC%B2%AD%EC%B6%98%20%EA%B3%A0%EC%A0%84"
-    },
-    {
-      "title": "고양이의 노래",
-      "store": "땡스북스",
-      "section": "금주의 책",
-      "publisher": "에이치비프레스",
-      "author": "이미나",
-      "week": "2026년 8월 3일 ~ 8월 9일",
-      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/weeklttb2026/",
-      "store_cover": "",
-      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791190314497.jpg",
-      "buy_link": "https://product.kyobobook.co.kr/detail/S000220428030",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EA%B3%A0%EC%96%91%EC%9D%B4%EC%9D%98%20%EB%85%B8%EB%9E%98"
+      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791176612869.jpg",
+      "buy_link": "https://product.kyobobook.co.kr/detail/S000221030664",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%9B%90%ED%95%9C%EB%8B%A4%EB%A9%B4%20%ED%97%88%EA%B5%AC%EB%A1%9C%20%EC%9D%BD%EC%96%B4%EB%8F%84%20%EC%A2%8B%EC%95%84"
     },
     {
       "title": "과수원을 지나며",
@@ -2106,8 +2132,8 @@
       "paper_no": "655",
       "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/tp-2026/",
       "store_cover": "",
-      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791173166877.jpg",
-      "buy_link": "https://product.kyobobook.co.kr/detail/S000218191485",
+      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791194324799.jpg",
+      "buy_link": "https://product.kyobobook.co.kr/detail/S000216830653",
       "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EB%8B%B4%EB%B2%BC%EB%9D%BD%20%EC%82%B0%EC%B1%85"
     },
     {
@@ -2210,8 +2236,8 @@
       "paper_no": "645",
       "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/tp-2026/",
       "store_cover": "",
-      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791193808603.jpg",
-      "buy_link": "https://product.kyobobook.co.kr/detail/S000220939389",
+      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791140719471.jpg",
+      "buy_link": "https://product.kyobobook.co.kr/detail/S000220453121",
       "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%ED%9D%AC%ED%9D%AC%ED%9D%AC"
     },
     {
@@ -2239,41 +2265,15 @@
       "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791141615932.jpg",
       "buy_link": "https://product.kyobobook.co.kr/detail/S000219854724",
       "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%84%9C%EB%A5%B8%EC%9D%98%20%EC%B9%9C%EA%B5%AC"
-    },
-    {
-      "title": "해파리 만개",
-      "store": "땡스북스",
-      "section": "땡스, 페이퍼!",
-      "publisher": "",
-      "author": "김초엽",
-      "paper_no": "642",
-      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/tp-2026/",
-      "store_cover": "",
-      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9788960909878.jpg",
-      "buy_link": "https://product.kyobobook.co.kr/detail/S000219752482",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%ED%95%B4%ED%8C%8C%EB%A6%AC%20%EB%A7%8C%EA%B0%9C"
-    },
-    {
-      "title": "수상할 만큼 완벽한 결혼식",
-      "store": "땡스북스",
-      "section": "땡스, 페이퍼!",
-      "publisher": "",
-      "author": "이소연",
-      "paper_no": "638",
-      "tb_page": "http://thanksbooks.com/site/thanksbooks/index.php/selection/tp-2026/",
-      "store_cover": "",
-      "cover": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791199312784.jpg",
-      "buy_link": "https://product.kyobobook.co.kr/detail/S000219545349",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%88%98%EC%83%81%ED%95%A0%20%EB%A7%8C%ED%81%BC%20%EC%99%84%EB%B2%BD%ED%95%9C%20%EA%B2%B0%ED%98%BC%EC%8B%9D"
     }
   ],
   "errors": [],
   "total": 236,
   "stores_attempted": [
-    "소심한책방",
-    "유어마인드",
-    "사적인서점",
     "북앤스페이스",
+    "유어마인드",
+    "소심한책방",
+    "사적인서점",
     "고요서사"
   ]
 }
