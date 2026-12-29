@@ -4,7 +4,7 @@
 
 ## 매일 갱신
 
-GitHub Actions(`.github/workflows/daily.yml`)가 매일 아침 07:47쯤 돌고, `data/`가 바뀌면 커밋한다. Vercel이 main의 커밋을 받아 사이트를 다시 올린다. 아이맥은 필요 없다.
+GitHub Actions(`.github/workflows/daily.yml`)가 매일 새벽 01:47에 예약돼 있고(GitHub 사정으로 보통 몇 시간 늦게, 아침 전후에 시작), `data/`가 바뀌면 커밋한다. Vercel이 main의 커밋을 받아 사이트를 다시 올린다. 아이맥은 필요 없다.
 
 손으로 돌리기: GitHub의 Actions 탭 → **매일 새 책 수집** → **Run workflow**
 
