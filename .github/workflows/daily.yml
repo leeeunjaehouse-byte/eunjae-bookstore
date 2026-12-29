@@ -1,0 +1,60 @@
+name: 매일 새 책 수집
+
+on:
+  schedule:
+    - cron: "47 22 * * *" # 매일 07:47 (한국 시간)
+  workflow_dispatch:
+  push:
+    branches: [crawl-on-github] # 시험용: 수집만 하고 저장하지 않음
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-crawl
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      TZ: Asia/Seoul
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install --quiet -r crawler/requirements.txt
+
+      - name: 국내 서점 수집
+        id: indie
+        continue-on-error: true
+        run: python crawler/indie_crawler.py
+
+      - name: 해외 서점 수집
+        id: overseas
+        continue-on-error: true
+        run: python crawler/overseas_crawler.py
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: data
+          path: data/*_books.json
+          retention-days: 7
+
+      - name: 저장
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "eunjae-bookstore bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet && exit 0
+          git commit -m "auto: $(date +%Y-%m-%d) 국내·해외 신간 자동 갱신"
+          git push
+
+      - name: 실패 확인
+        run: |
+          python crawler/store.py
+          [ "${{ steps.indie.outcome }}" = success ] && [ "${{ steps.overseas.outcome }}" = success ]
