@@ -331,7 +331,7 @@ def crawl_cafe24(src):
                 img = it.find("img")
                 if img:
                     title = (img.get("alt") or "").strip()
-            if not title:
+            if not title or "개인결제" in title:  # 손님 이름이 든 개인 결제창은 책이 아님
                 continue
 
             # 표지 — 여러 lazy-loading 패턴
