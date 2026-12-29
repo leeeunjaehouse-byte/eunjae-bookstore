@@ -1,5 +1,5 @@
 window.__OVERSEAS_BOOKS_DATA__ = {
-  "updated_at": "2026-12-29T09:41:15.834570+09:00",
+  "updated_at": "2026-12-29T13:24:43.865634+09:00",
   "today": "2026-12-29",
   "books": [
     {
