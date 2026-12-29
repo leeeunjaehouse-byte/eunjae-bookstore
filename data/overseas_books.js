@@ -1,17 +1,182 @@
 window.__OVERSEAS_BOOKS_DATA__ = {
-  "updated_at": "2026-12-29T13:24:43.865634+09:00",
-  "today": "2026-12-29",
+  "updated_at": "2026-12-30T08:18:53.675053+09:00",
+  "today": "2026-12-30",
   "books": [
     {
-      "title": "Go Out #207 Jan. 2027",
+      "title": "Accommodating Spaces: Adaptive Architecture of 40 Mosques in Berlin",
       "store": "Do you read me?!",
       "city": "베를린",
       "section": "잡지·아트북",
-      "author": "Sanei Shobo",
-      "store_cover": "",
-      "store_link": "https://www.doyoureadme.de/products/go-out-207-jan-2027",
-      "published_at": "2026-12-28T13:11:27+01:00",
-      "cover": ""
+      "author": "Set Margins",
+      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44590-Accommodating-Spaces--Adaptive-Architecture-of-40-Mosques-in-Berlin.jpg?v=1798544136",
+      "store_link": "https://www.doyoureadme.de/products/accommodating-spaces-adaptive-architecture-of-40-mosques-in-berlin",
+      "published_at": "2026-12-29T12:58:22+01:00",
+      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44590-Accommodating-Spaces--Adaptive-Architecture-of-40-Mosques-in-Berlin.jpg?v=1798544136"
+    },
+    {
+      "title": "Girl Reader",
+      "store": "Do you read me?!",
+      "city": "베를린",
+      "section": "잡지·아트북",
+      "author": "Set Margins",
+      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44592-Girl-Reader.jpg?v=1798544137",
+      "store_link": "https://www.doyoureadme.de/products/girl-reader",
+      "published_at": "2026-12-29T12:58:03+01:00",
+      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44592-Girl-Reader.jpg?v=1798544137"
+    },
+    {
+      "title": "Isolarii #18: A Human Continent - Abdellatif Laâbi",
+      "store": "Do you read me?!",
+      "city": "베를린",
+      "section": "잡지·아트북",
+      "author": "Isolarii",
+      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44600-Isolarii-_18--A-Human-Continent---Abdellatif-Laabi.jpg?v=1798544137",
+      "store_link": "https://www.doyoureadme.de/products/isolarii-18-a-human-continent-abdellatif-laabi",
+      "published_at": "2026-12-29T12:57:48+01:00",
+      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44600-Isolarii-_18--A-Human-Continent---Abdellatif-Laabi.jpg?v=1798544137"
+    },
+    {
+      "title": "I'm Inside: Tagging architecture in Eastern European cold war propaganda postcards",
+      "store": "Do you read me?!",
+      "city": "베를린",
+      "section": "잡지·아트북",
+      "author": "Set Margins",
+      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44598--I_m-Inside--Tagging-architecture-in-Eastern-European-cold-war-propaganda-postcards.jpg?v=1798544137",
+      "store_link": "https://www.doyoureadme.de/products/im-inside-tagging-architecture-in-eastern-european-cold-war-propaganda-postcards",
+      "published_at": "2026-12-29T12:53:08+01:00",
+      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44598--I_m-Inside--Tagging-architecture-in-Eastern-European-cold-war-propaganda-postcards.jpg?v=1798544137"
+    },
+    {
+      "title": "A Snake Playing a Saxophone - Ian Lynam",
+      "store": "Do you read me?!",
+      "city": "베를린",
+      "section": "잡지·아트북",
+      "author": "Set Margins",
+      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44591-A-Snake-Playing-a-Saxophone---Ian-Lynam.jpg?v=1798544137",
+      "store_link": "https://www.doyoureadme.de/products/a-snake-playing-a-saxophone-ian-lynam",
+      "published_at": "2026-12-29T12:52:46+01:00",
+      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44591-A-Snake-Playing-a-Saxophone---Ian-Lynam.jpg?v=1798544137"
+    },
+    {
+      "title": "Artforum Dec. 2026",
+      "store": "Do you read me?!",
+      "city": "베를린",
+      "section": "잡지·아트북",
+      "author": "Artforum",
+      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44595-Artforum-Dec.-2026.jpg?v=1798544137",
+      "store_link": "https://www.doyoureadme.de/products/artforum-dec-2026",
+      "published_at": "2026-12-29T12:52:31+01:00",
+      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44595-Artforum-Dec.-2026.jpg?v=1798544137"
+    },
+    {
+      "title": "RiCE Food Culture Journal #50",
+      "store": "Do you read me?!",
+      "city": "베를린",
+      "section": "잡지·아트북",
+      "author": "Ricepress",
+      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44605-RiCE-Food-Culture-Journal-_50.jpg?v=1798544137",
+      "store_link": "https://www.doyoureadme.de/products/rice-food-culture-journal-50",
+      "published_at": "2026-12-29T12:52:08+01:00",
+      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44605-RiCE-Food-Culture-Journal-_50.jpg?v=1798544137"
+    },
+    {
+      "title": "Language of the Night - Ursula K. Le Guin",
+      "store": "Do you read me?!",
+      "city": "베를린",
+      "section": "잡지·아트북",
+      "author": "Silver Press",
+      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44602-Language-of-the-Night---Ursula-K.-Le-Guin.jpg?v=1798544137",
+      "store_link": "https://www.doyoureadme.de/products/language-of-the-night-ursula-k-le-guin",
+      "published_at": "2026-12-29T12:50:24+01:00",
+      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44602-Language-of-the-Night---Ursula-K.-Le-Guin.jpg?v=1798544137"
+    },
+    {
+      "title": "Crafting Kin: Pedagogy & Strategy in Socially-Engaged Art",
+      "store": "Do you read me?!",
+      "city": "베를린",
+      "section": "잡지·아트북",
+      "author": "Set Margins",
+      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44612-Crafting-Kin--Pedagogy-_-Strategy-in-Socially-Engaged-Art.jpg?v=1798544137",
+      "store_link": "https://www.doyoureadme.de/products/crafting-kin-pedagogy-strategy-in-socially-engaged-art",
+      "published_at": "2026-12-29T12:50:10+01:00",
+      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44612-Crafting-Kin--Pedagogy-_-Strategy-in-Socially-Engaged-Art.jpg?v=1798544137"
+    },
+    {
+      "title": "Popeye #957 Jan. 2027",
+      "store": "Do you read me?!",
+      "city": "베를린",
+      "section": "잡지·아트북",
+      "author": "Magazinehouse",
+      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44604-Popeye-_957-Jan.-2027.jpg?v=1798544137",
+      "store_link": "https://www.doyoureadme.de/products/popeye-957-jan-2027",
+      "published_at": "2026-12-29T12:49:52+01:00",
+      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44604-Popeye-_957-Jan.-2027.jpg?v=1798544137"
+    },
+    {
+      "title": "Little White Lies #115 Oct./Nov. 2026",
+      "store": "Do you read me?!",
+      "city": "베를린",
+      "section": "잡지·아트북",
+      "author": "Little White Lies",
+      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44608-Little-White-Lies-_115-Oct.-Nov.-2026.jpg?v=1798544137",
+      "store_link": "https://www.doyoureadme.de/products/little-white-lies-115-oct-nov-2026",
+      "published_at": "2026-12-29T12:45:47+01:00",
+      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44608-Little-White-Lies-_115-Oct.-Nov.-2026.jpg?v=1798544137"
+    },
+    {
+      "title": "The Greatest #30 A/W 2026",
+      "store": "Do you read me?!",
+      "city": "베를린",
+      "section": "잡지·아트북",
+      "author": "The Greatest Magazine",
+      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44609-The-Greatest-_30-A-W-2026---The-Evernew.jpg?v=1798544138",
+      "store_link": "https://www.doyoureadme.de/products/the-greatest-30-a-w-2026",
+      "published_at": "2026-12-29T12:45:27+01:00",
+      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44609-The-Greatest-_30-A-W-2026---The-Evernew.jpg?v=1798544138"
+    },
+    {
+      "title": "Indie #73 - Good Times",
+      "store": "Do you read me?!",
+      "city": "베를린",
+      "section": "잡지·아트북",
+      "author": "Indie Magazine",
+      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44593-Indie-_73---Good-Times.jpg?v=1798544138",
+      "store_link": "https://www.doyoureadme.de/products/indie-73-good-times",
+      "published_at": "2026-12-29T12:44:28+01:00",
+      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44593-Indie-_73---Good-Times.jpg?v=1798544138"
+    },
+    {
+      "title": "Sight & Sound Dec. 2026",
+      "store": "Do you read me?!",
+      "city": "베를린",
+      "section": "잡지·아트북",
+      "author": "Sight and Sound",
+      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44607-Sight-_-Sound-Dec.-2026.jpg?v=1798544138",
+      "store_link": "https://www.doyoureadme.de/products/sight-sound-dec-2026",
+      "published_at": "2026-12-29T12:43:22+01:00",
+      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44607-Sight-_-Sound-Dec.-2026.jpg?v=1798544138"
+    },
+    {
+      "title": "Casa Brutus #321 Jan. 2027",
+      "store": "Do you read me?!",
+      "city": "베를린",
+      "section": "잡지·아트북",
+      "author": "Magazinehouse",
+      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44606-Casa-Brutus-_321-Jan.-2027.jpg?v=1798544138",
+      "store_link": "https://www.doyoureadme.de/products/casa-brutus-321-jan-2027",
+      "published_at": "2026-12-29T12:41:40+01:00",
+      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44606-Casa-Brutus-_321-Jan.-2027.jpg?v=1798544138"
+    },
+    {
+      "title": "Real Review #19/#20 Winter 2026",
+      "store": "Do you read me?!",
+      "city": "베를린",
+      "section": "잡지·아트북",
+      "author": "Real Review",
+      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44596-Real-Review-_19-_20-Winter-2026.jpg?v=1798544207",
+      "store_link": "https://www.doyoureadme.de/products/real-review-19-20-winter-2026",
+      "published_at": "2026-12-29T12:41:25+01:00",
+      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44596-Real-Review-_19-_20-Winter-2026.jpg?v=1798544207"
     },
     {
       "title": "Made in Japan: Generations",
@@ -19,10 +184,10 @@ window.__OVERSEAS_BOOKS_DATA__ = {
       "city": "베를린",
       "section": "잡지·아트북",
       "author": "Victionary",
-      "store_cover": "",
+      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44601-Made-in-Japan--Generations.jpg?v=1798544137",
       "store_link": "https://www.doyoureadme.de/products/made-in-japan-generations",
       "published_at": "2026-12-28T12:32:48+01:00",
-      "cover": ""
+      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44601-Made-in-Japan--Generations.jpg?v=1798544137"
     },
     {
       "title": "Fem Pub: Cold Type, Hot Politics 1960-1990",
@@ -30,21 +195,10 @@ window.__OVERSEAS_BOOKS_DATA__ = {
       "city": "베를린",
       "section": "잡지·아트북",
       "author": "Bikini Books",
-      "store_cover": "",
+      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44599-Fem-Pub--Cold-Type_-Hot-Politics-1960-1990.jpg?v=1798544138",
       "store_link": "https://www.doyoureadme.de/products/fem-pub-cold-type-hot-politics-1960-1990",
       "published_at": "2026-12-28T11:46:11+01:00",
-      "cover": ""
-    },
-    {
-      "title": "Monocle - The Escapist - Travel Special Issue #5 2026/2027",
-      "store": "Do you read me?!",
-      "city": "베를린",
-      "section": "잡지·아트북",
-      "author": "Monocle",
-      "store_cover": "",
-      "store_link": "https://www.doyoureadme.de/products/monocle-the-escapist-travel-special-issue-5-2026-2027",
-      "published_at": "2026-12-28T10:43:04+01:00",
-      "cover": ""
+      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44599-Fem-Pub--Cold-Type_-Hot-Politics-1960-1990.jpg?v=1798544138"
     },
     {
       "title": "French Fries #12 A/W 2026",
@@ -67,160 +221,6 @@ window.__OVERSEAS_BOOKS_DATA__ = {
       "store_link": "https://www.doyoureadme.de/products/serviette-9-2026-food-is-war-food-is-peace",
       "published_at": "2026-12-22T15:50:33+01:00",
       "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44572-Serviette-9-2026_Food-Is-War-Food-Is-Peace-1.jpg?v=1797949541"
-    },
-    {
-      "title": "Popeye - The World's Best Rooms (Special Edition)",
-      "store": "Do you read me?!",
-      "city": "베를린",
-      "section": "잡지·아트북",
-      "author": "Magazinehouse",
-      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44588-Popeye-The-Worlds-Best-Rooms_Special-Edition-1.jpg?v=1797949542",
-      "store_link": "https://www.doyoureadme.de/products/popeye-the-worlds-best-rooms-special-edition",
-      "published_at": "2026-12-22T15:49:39+01:00",
-      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44588-Popeye-The-Worlds-Best-Rooms_Special-Edition-1.jpg?v=1797949542"
-    },
-    {
-      "title": "BRUTUS #1067 2026",
-      "store": "Do you read me?!",
-      "city": "베를린",
-      "section": "잡지·아트북",
-      "author": "Magazinehouse",
-      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44587-BRUTUS-1067-2026-1.jpg?v=1797949541",
-      "store_link": "https://www.doyoureadme.de/products/brutus-1067-2026",
-      "published_at": "2026-12-22T15:49:39+01:00",
-      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44587-BRUTUS-1067-2026-1.jpg?v=1797949541"
-    },
-    {
-      "title": "BRUTUS #1066 2026",
-      "store": "Do you read me?!",
-      "city": "베를린",
-      "section": "잡지·아트북",
-      "author": "Magazinehouse",
-      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44586-BRUTUS-1066-2026-1.jpg?v=1797949542",
-      "store_link": "https://www.doyoureadme.de/products/brutus-1066-2026",
-      "published_at": "2026-12-22T15:49:39+01:00",
-      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44586-BRUTUS-1066-2026-1.jpg?v=1797949542"
-    },
-    {
-      "title": "Men's Fudge #188 Jan. 2027",
-      "store": "Do you read me?!",
-      "city": "베를린",
-      "section": "잡지·아트북",
-      "author": "Sanei Shobo",
-      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44585-Men_s-Fudge-188-Jan-2027-1.jpg?v=1797949541",
-      "store_link": "https://www.doyoureadme.de/products/mens-fudge-188-jan-2027",
-      "published_at": "2026-12-22T15:49:39+01:00",
-      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44585-Men_s-Fudge-188-Jan-2027-1.jpg?v=1797949541"
-    },
-    {
-      "title": "CAP 74024 #23 2026",
-      "store": "Do you read me?!",
-      "city": "베를린",
-      "section": "잡지·아트북",
-      "author": "CAP 74024",
-      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44579-CAP-74024-23-2026-1.jpg?v=1797949541",
-      "store_link": "https://www.doyoureadme.de/products/cap-74024-23-2026",
-      "published_at": "2026-12-22T15:49:11+01:00",
-      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44579-CAP-74024-23-2026-1.jpg?v=1797949541"
-    },
-    {
-      "title": "Revue Faire #57 - The Book: The New Face of Photophilia",
-      "store": "Do you read me?!",
-      "city": "베를린",
-      "section": "잡지·아트북",
-      "author": "Editions Empire",
-      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44578-Revue-Faire-57_The-Book-The-New-Face-of-Photophilia-1.jpg?v=1797949541",
-      "store_link": "https://www.doyoureadme.de/products/revue-faire-57-the-book-the-new-face-of-photophilia",
-      "published_at": "2026-12-22T15:49:11+01:00",
-      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44578-Revue-Faire-57_The-Book-The-New-Face-of-Photophilia-1.jpg?v=1797949541"
-    },
-    {
-      "title": "MONOLITH - Robert Zandvliet",
-      "store": "Do you read me?!",
-      "city": "베를린",
-      "section": "잡지·아트북",
-      "author": "Jap Sam Books",
-      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44577-MONOLITH_Robert-Zandvliet-1.jpg?v=1797949541",
-      "store_link": "https://www.doyoureadme.de/products/monolith-robert-zandvliet",
-      "published_at": "2026-12-22T15:49:11+01:00",
-      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44577-MONOLITH_Robert-Zandvliet-1.jpg?v=1797949541"
-    },
-    {
-      "title": "Service #3 2026",
-      "store": "Do you read me?!",
-      "city": "베를린",
-      "section": "잡지·아트북",
-      "author": "Service Magazine",
-      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44576-Service-3-2026-1.jpg?v=1797949541",
-      "store_link": "https://www.doyoureadme.de/products/service-3-2026",
-      "published_at": "2026-12-22T15:49:11+01:00",
-      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44576-Service-3-2026-1.jpg?v=1797949541"
-    },
-    {
-      "title": "Fudge Magazine #281 Dec. 2026",
-      "store": "Do you read me?!",
-      "city": "베를린",
-      "section": "잡지·아트북",
-      "author": "Sanei Shobo",
-      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44584-Fudge-Magazine-281-Dec-2026-1.jpg?v=1797949541",
-      "store_link": "https://www.doyoureadme.de/products/fudge-magazine-281-dec-2026",
-      "published_at": "2026-12-22T15:49:10+01:00",
-      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44584-Fudge-Magazine-281-Dec-2026-1.jpg?v=1797949541"
-    },
-    {
-      "title": "System Collections #4 Spring/Summer 2027",
-      "store": "Do you read me?!",
-      "city": "베를린",
-      "section": "잡지·아트북",
-      "author": "System",
-      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44583-System-Collections-4-SS-2027-1.jpg?v=1797949541",
-      "store_link": "https://www.doyoureadme.de/products/system-collections-4-spring-summer-2027",
-      "published_at": "2026-12-22T15:49:10+01:00",
-      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44583-System-Collections-4-SS-2027-1.jpg?v=1797949541"
-    },
-    {
-      "title": "Vogue Paris Collections - Spring/Summer 2027",
-      "store": "Do you read me?!",
-      "city": "베를린",
-      "section": "잡지·아트북",
-      "author": "Condé Nast",
-      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44582-Vogue-Paris-Collection_SS-2027-1.jpg?v=1797949541",
-      "store_link": "https://www.doyoureadme.de/products/vogue-paris-collections-spring-summer-2027",
-      "published_at": "2026-12-22T15:49:10+01:00",
-      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44582-Vogue-Paris-Collection_SS-2027-1.jpg?v=1797949541"
-    },
-    {
-      "title": "Alvento #48",
-      "store": "Do you read me?!",
-      "city": "베를린",
-      "section": "잡지·아트북",
-      "author": "Alvento",
-      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44580-Alvento-48-1.jpg?v=1797949541",
-      "store_link": "https://www.doyoureadme.de/products/alvento-48",
-      "published_at": "2026-12-22T15:49:10+01:00",
-      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44580-Alvento-48-1.jpg?v=1797949541"
-    },
-    {
-      "title": "Making There From Here - Julie Cockburn",
-      "store": "Do you read me?!",
-      "city": "베를린",
-      "section": "잡지·아트북",
-      "author": "Chose Commune",
-      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44549-Making-There-From-Here_Julie-Cockburn-1.jpg?v=1797939772",
-      "store_link": "https://www.doyoureadme.de/products/making-there-from-here-julie-cockburn",
-      "published_at": "2026-12-22T12:45:40+01:00",
-      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44549-Making-There-From-Here_Julie-Cockburn-1.jpg?v=1797939772"
-    },
-    {
-      "title": "Rouleur #147 2026",
-      "store": "Do you read me?!",
-      "city": "베를린",
-      "section": "잡지·아트북",
-      "author": "Rouleur",
-      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44571-Rouleur-147-2026-1.jpg?v=1797939773",
-      "store_link": "https://www.doyoureadme.de/products/rouleur-147-2026",
-      "published_at": "2026-12-22T12:45:39+01:00",
-      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44571-Rouleur-147-2026-1.jpg?v=1797939773"
     },
     {
       "title": "Selfdesign?/Autoprogettazione?",
@@ -443,6 +443,28 @@ window.__OVERSEAS_BOOKS_DATA__ = {
       "cover": "https://cdn.shopify.com/s/files/1/0221/7340/files/Major-Arcana-v2-600x730.jpg?v=1713713074"
     },
     {
+      "title": "The Egg Game",
+      "store": "Magma Books",
+      "city": "런던",
+      "section": "디자인·아트",
+      "author": "Different than Magma",
+      "store_cover": "https://cdn.shopify.com/s/files/1/0285/4760/files/61MbJXiomeL.jpg?v=1733852707",
+      "store_link": "https://magmabooks.com/products/the-egg-game",
+      "published_at": "2026-12-29T11:26:05+00:00",
+      "cover": "https://cdn.shopify.com/s/files/1/0285/4760/files/61MbJXiomeL.jpg?v=1733852707"
+    },
+    {
+      "title": "KING KONG #22",
+      "store": "Magma Books",
+      "city": "런던",
+      "section": "디자인·아트",
+      "author": "Different than Magma",
+      "store_cover": "https://cdn.shopify.com/s/files/1/0285/4760/files/Screenshot_2026-12-29_110810.png?v=1798543017",
+      "store_link": "https://magmabooks.com/products/king-kong-21-copy",
+      "published_at": "2026-12-29T11:19:43+00:00",
+      "cover": "https://cdn.shopify.com/s/files/1/0285/4760/files/Screenshot_2026-12-29_110810.png?v=1798543017"
+    },
+    {
       "title": "The Digital Marketing Handbook",
       "store": "Magma Books",
       "city": "런던",
@@ -639,28 +661,6 @@ window.__OVERSEAS_BOOKS_DATA__ = {
       "store_link": "https://magmabooks.com/products/dot-39-copy",
       "published_at": "2026-12-21T15:57:12+00:00",
       "cover": "https://cdn.shopify.com/s/files/1/0285/4760/files/Screenshot_2026-12-21_152406.png?v=1797868581"
-    },
-    {
-      "title": "Calm for Busy Birds",
-      "store": "Magma Books",
-      "city": "런던",
-      "section": "디자인·아트",
-      "author": "Different than Magma",
-      "store_cover": "https://cdn.shopify.com/s/files/1/0285/4760/files/Screenshot_2026-12-21_152902.png?v=1797867710",
-      "store_link": "https://magmabooks.com/products/how-to-be-a-fit-bird-marion-deuchars-copy",
-      "published_at": "2026-12-21T15:42:18+00:00",
-      "cover": "https://cdn.shopify.com/s/files/1/0285/4760/files/Screenshot_2026-12-21_152902.png?v=1797867710"
-    },
-    {
-      "title": "An Opinionated Guide to London Pub Walks",
-      "store": "Magma Books",
-      "city": "런던",
-      "section": "디자인·아트",
-      "author": "Different than Magma",
-      "store_cover": "https://cdn.shopify.com/s/files/1/0285/4760/files/Screenshot_2026-12-21_153329.png?v=1797867549",
-      "store_link": "https://magmabooks.com/products/an-opinionated-guide-to-london-bookshops-copy",
-      "published_at": "2026-12-21T15:39:23+00:00",
-      "cover": "https://cdn.shopify.com/s/files/1/0285/4760/files/Screenshot_2026-12-21_153329.png?v=1797867549"
     },
     {
       "title": "Always Reaching: The Selected Writings",
