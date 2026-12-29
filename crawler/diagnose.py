@@ -1,16 +1,17 @@
-"""시험용: 0권이 나온 서점이 어떤 화면을 돌려주는지 확인."""
-import re
-import indie_crawler as ic
-import overseas_crawler as oc
+"""시험용: 자기 이름을 밝히고 접속하면 열리는지, Daunt 새 책 페이지는 어떤지 확인."""
+import re, requests
 from bs4 import BeautifulSoup
-
-for url in [ic.SOURCES[0]["url"], ic.SOURCES[1]["url"], ic.SOURCES[5]["url"], ic.TB_FALLBACK_WEEKLY, "http://thanksbooks.com/robots.txt", "https://www.your-mind.com/robots.txt"]:
-    r = ic.requests.get(url, headers=ic.HEADERS, timeout=20, verify=False)
-    print("=====", url, r.status_code, r.url, len(r.content), {k: v for k, v in r.headers.items() if k.lower() in ("server", "content-type", "location", "x-cache", "cf-mitigated")})
+H = {"User-Agent": "eunjae-bookstore/1.0 (+https://book.lee-eunjae.com)"}
+def show(u):
+    r = requests.get(u, headers=H, timeout=20)
     s = BeautifulSoup(r.text, "lxml")
-    print("title:", s.title and s.title.get_text(strip=True), "| li ids:", len(s.select("li[id^=anchorBoxId_]")), "| prdList:", len(s.select(".prdList")), "| exhibit:", bool(s.find(id="exhibit")))
-    print(re.sub(r"\s+", " ", r.text)[:700])
-    el = s.select_one("li[id^=anchorBoxId_]")
-    if el: print("ITEM:", re.sub(r"\s+", " ", str(el))[:1500]); print("PARENT:", el.parent.name, el.parent.get("class"), el.parent.parent.get("class"))
-r = oc.requests.get("https://dauntbooks.co.uk/shop/?orderby=date", headers=oc.HEADERS, timeout=20)
-print("===== daunt", r.status_code, re.sub(r"\s+", " ", r.text)[:500])
+    print("=====", u.split("?")[0], r.status_code, r.url.split("?")[0], len(r.content), "prdList", len(s.select("ul.prdList > li")))
+    return r, s
+r, s = show("https://www.your-mind.com/robots.txt"); print(re.sub(r"\s*\n\s*", " / ", r.text)[-420:])
+show("https://www.your-mind.com/product/list.html?cate_no=27")
+r, s = show("http://thanksbooks.com/robots.txt"); print("cupid" in r.text)
+r, s = show("https://dauntbooks.co.uk/robots.txt"); print(re.sub(r"\s*\n\s*", " / ", r.text)[:400])
+for u in ["https://dauntbooks.co.uk/shop/", "https://dauntbooks.co.uk/new-releases/", "https://dauntbooks.co.uk/category/books/"]:
+    r, s = show(u); print("title", s.title and s.title.text.strip(), "li.product", len(s.select("li.product")))
+    a = next((a for a in s.select("main a[href*='/shop/books/']")), None)
+    if a: print("CARD", re.sub(r"\s+", " ", str(a.parent.parent))[:1800])
