@@ -12,6 +12,7 @@ from datetime import datetime, timezone, timedelta
 from urllib.parse import urljoin, quote
 
 import store
+import thanksbooks_instagram as tb_instagram
 
 try:
     import requests
@@ -272,6 +273,13 @@ def kyobo_lookup(title, author=""):
 
 
 def crawl_thanksbooks():
+    if tb_instagram.enabled():
+        print("  - 땡스북스 / 인스타그램")
+        books = tb_instagram.collect(store.load_previous("indie_books").get("books", []))
+        print(f"    → {len(books)}건")
+        for b in books:
+            b["author"] = _clean_author(b["author"])
+        return books
     weekly_url, paper_url = _tb_discover_urls()
     print(f"  - 땡스북스 / 금주의 책: {weekly_url}")
     weekly = _parse_tb_weekly(_tb_exhibit_lines(weekly_url))
@@ -488,7 +496,7 @@ def main():
 
         def _kyobo(b):
             try:
-                meta = kyobo_lookup(b["title"], b.get("author", ""))
+                meta = kyobo_lookup(b["title"], b.get("author") or b.get("publisher", ""))
                 if meta.get("cover"):
                     b["cover"] = meta["cover"]
                 if meta.get("buy_link"):
@@ -531,6 +539,8 @@ def main():
 
     expected = [(s["store"], s["section"]) for s in SOURCES + IMWEB_SOURCES]
     expected += [("땡스북스", "금주의 책"), ("땡스북스", "땡스, 페이퍼!")]
+    if tb_instagram.enabled():
+        expected.append(("땡스북스", tb_instagram.ARRIVAL))
     store.save(
         "indie_books",
         "__INDIE_BOOKS_DATA__",

@@ -14,8 +14,9 @@ from pathlib import Path
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 KST = timezone(timedelta(hours=9))
 STALE_LIMIT_DAYS = 7
-# GitHub 서버에는 보안 확인 화면을 보여 주는 서점. 매일 시도는 하되 실패 알림은 내지 않는다.
-KNOWN_BLOCKED = {"땡스북스/금주의 책", "땡스북스/땡스, 페이퍼!"}
+# 땡스북스 홈페이지는 GitHub 서버를 막아 이 날짜에 멈췄다. 인스타그램 연결 전까지는 실패 알림을 내지 않고,
+# 한 번이라도 연결되면 날짜가 달라져 다른 서점처럼 알림이 켜진다.
+THANKSBOOKS_FROZEN = "2026-10-08"
 
 
 def load_previous(name):
@@ -85,7 +86,7 @@ def check_stale(name):
     bad = [
         label
         for label, since in data.get("stale", {}).items()
-        if label not in KNOWN_BLOCKED
+        if not (label.startswith("땡스북스/") and since == THANKSBOOKS_FROZEN)
         and (today - date.fromisoformat(since)).days >= STALE_LIMIT_DAYS
     ]
     for label in bad:

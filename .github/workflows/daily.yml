@@ -29,6 +29,8 @@ jobs:
       - name: 국내 서점 수집
         id: indie
         continue-on-error: true
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }} # 땡스북스 인스타그램 읽기용
         run: python crawler/indie_crawler.py
 
       - name: 해외 서점 수집

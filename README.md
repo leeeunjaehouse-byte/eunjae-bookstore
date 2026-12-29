@@ -14,6 +14,7 @@ GitHub Actions(`.github/workflows/daily.yml`)가 매일 아침 07:47쯤 돌고, 
 - `data/indie_books.*`: 국내 서점 7곳
 - `data/overseas_books.*`: 해외 서점 7곳
 - `crawler/indie_crawler.py`, `crawler/overseas_crawler.py`: 수집 코드. 서점 추가는 파일 위쪽 목록에서
+- `crawler/thanksbooks_instagram.py`: 땡스북스 인스타그램 글에서 책 뽑기
 - `crawler/store.py`: 저장과 실패 처리
 
 ## 수집이 안 될 때
@@ -21,4 +22,6 @@ GitHub Actions(`.github/workflows/daily.yml`)가 매일 아침 07:47쯤 돌고, 
 - 한 서점이 비면 그 서점만 직전 목록을 유지하고, 데이터의 `stale`에 마지막으로 성공한 날을 적는다.
 - 절반 넘게 비면 저장하지 않고 실행을 실패로 표시한다.
 - 한 서점이 7일 넘게 비면 나머지는 저장하고 실행을 실패로 표시한다.
-- 땡스북스는 GitHub 서버에 보안 확인 화면을 보여 줘서 2026-10-08 목록에 멈춰 있다.
+- 땡스북스 홈페이지는 GitHub 서버에 보안 확인 화면을 보여 줘서 읽지 않는다. 대신 인스타그램 공식 API로 @thanksbooks 글을 읽는다.
+  - GitHub 저장소 Settings → Secrets and variables → Actions 에 `IG_TOKEN`이 있을 때만 켜진다. 없으면 2026-10-08 목록 그대로다.
+  - 키가 끊기면 "인스타그램 연결 오류 (코드 190…)"가 실행 기록에 남는다. 새 키를 만들어 `IG_TOKEN`을 바꾸면 된다.
