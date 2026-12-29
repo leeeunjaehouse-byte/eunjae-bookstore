@@ -115,6 +115,9 @@ def crawl_daunt(src):
         })
         if len(books) >= src["max"]:
             break
+    if not books:
+        title = soup.title.get_text(strip=True) if soup.title else "제목 없음"
+        print(f"  ! 책 카드 없음: {r.url} ({title}, {len(r.text)}자)")
     return books
 
 

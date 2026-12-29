@@ -51,6 +51,9 @@ def save(name, js_var, expected, books, errors, extra):
     lines += [f"- 새 책: {b['store']} · {b['title']}" for b in new]
     lines += [f"- ⚠️ {label}: {since} 이후 수집 안 됨, 직전 목록 유지" for label, since in stale.items()]
     lines += [f"- 오류: {e}" for e in errors]
+    no_cover = [b for b in merged if not b.get("cover")]
+    if no_cover:
+        lines.append(f"- 표지 없음 {len(no_cover)}권")
     report = "\n".join(lines) + "\n"
     print(report)
     if os.environ.get("GITHUB_STEP_SUMMARY"):

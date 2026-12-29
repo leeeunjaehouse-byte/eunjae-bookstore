@@ -38,11 +38,8 @@ jobs:
         continue-on-error: true
         run: python crawler/overseas_crawler.py
 
-      - uses: actions/upload-artifact@v4
-        with:
-          name: data
-          path: data/*_books.json
-          retention-days: 7
+      - name: 결과 요약
+        run: git diff --stat; python -c "import json;[print(json.dumps(b,ensure_ascii=False)) for f in ('indie_books','overseas_books') for b in {x['store']+x['section']:x for x in json.load(open(f'data/{f}.json'))['books']}.values()]"
 
       - name: 저장
         if: github.ref == 'refs/heads/main'
