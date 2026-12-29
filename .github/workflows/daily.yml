@@ -28,11 +28,6 @@ jobs:
 
       - run: pip install --quiet -r crawler/requirements.txt
 
-      - name: 진단
-        if: github.ref != 'refs/heads/main'
-        continue-on-error: true
-        run: python crawler/diagnose.py
-
       - name: 국내 서점 수집
         id: indie
         continue-on-error: true

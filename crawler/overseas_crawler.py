@@ -3,11 +3,11 @@
 """
 이은재서점 — 해외 서점 큐레이션 크롤러
 - Shopify 서점: /products.json (published_at 최신순) — 표지·링크·출판사 그대로
-- Daunt Books: WooCommerce(/shop?orderby=date), 장바구니 aria-label 에서 제목 추출
+- Daunt Books: 새 책 페이지(/new-releases)의 책 카드
 - 결과: data/overseas_books.json + data/overseas_books.js  (window.__OVERSEAS_BOOKS_DATA__)
 """
 
-import re, time
+import time
 from datetime import datetime, timezone, timedelta
 
 import requests, urllib3
@@ -36,9 +36,9 @@ SHOPIFY = [
     {"store": "Gestalten", "city": "출판사", "section": "디자인", "base": "https://shop.gestalten.com", "max": 20},
 ]
 
-# WooCommerce (Daunt)
-WOO = [
-    {"store": "Daunt Books", "city": "런던", "section": "문학·신간", "url": "https://dauntbooks.co.uk/shop/?orderby=date", "base": "https://dauntbooks.co.uk", "max": 20},
+# Daunt Books — 새 책 페이지 (/shop 목록은 2026-12 현재 서점 쪽 오류로 안 열림)
+DAUNT = [
+    {"store": "Daunt Books", "city": "런던", "section": "문학·신간", "url": "https://dauntbooks.co.uk/new-releases/", "max": 20},
 ]
 
 
@@ -90,53 +90,28 @@ def crawl_shopify(src):
     return books
 
 
-def crawl_woocommerce(src):
+def crawl_daunt(src):
     r = fetch(src["url"])
     if not r:
         return []
     soup = BeautifulSoup(r.text, "lxml")
     books, seen = [], set()
-    for li in soup.select("li.product"):
-        a = li.select_one("a.woocommerce-loop-product__link, a.woocommerce-LoopProduct-link")
-        if not a:
+    for card in soup.select(".archive-product"):
+        box = card.select_one("[data-href]")
+        title_el = card.select_one(".archive-product_product-title")
+        if not box or not title_el or box["data-href"] in seen:
             continue
-        link = a.get("href", "")
-        # 제목: 장바구니 버튼 aria-label "Add to basket: “제목”" 에서 추출
-        title = ""
-        cart = li.select_one("a.add_to_cart_button, a.ajax_add_to_cart")
-        if cart and cart.get("aria-label"):
-            m = re.search(r'[“"\'](.+?)[”"\']', cart.get("aria-label"))
-            if m:
-                title = m.group(1).strip()
-        if not title:
-            # 폴백: li 텍스트 첫 줄
-            txt = li.get_text(" ", strip=True)
-            title = re.split(r"\s+£", txt)[0].strip()[:80]
-        if not title or link in seen:
-            continue
-        seen.add(link)
-        # 표지: data-srcset 최대 해상도 또는 data-src
-        img = li.select_one("img")
-        cover = ""
-        if img:
-            ds = img.get("data-srcset") or ""
-            if ds:
-                cover = ds.split(",")[-1].strip().split(" ")[0]
-            cover = cover or img.get("data-src") or img.get("src") or ""
-        # 저자/가격 (있으면)
-        author = ""
-        full = li.get_text(" ", strip=True)
-        m = re.search(re.escape(title) + r"\s+(.+?)\s*£", full)
-        if m:
-            author = m.group(1).strip()[:40]
+        seen.add(box["data-href"])
+        author_el = card.select_one(".archive-product_product-author")
+        img = card.select_one("img[data-src]")
         books.append({
-            "title": title,
+            "title": title_el.get_text(" ", strip=True),
             "store": src["store"],
             "city": src["city"],
             "section": src["section"],
-            "author": author,
-            "store_cover": cover,
-            "store_link": link,
+            "author": author_el.get_text(" ", strip=True) if author_el else "",
+            "store_cover": img["data-src"] if img else "",
+            "store_link": box["data-href"],
         })
         if len(books) >= src["max"]:
             break
@@ -157,10 +132,10 @@ def main():
             errors.append(f"{src['store']}: {e}")
         time.sleep(0.5)
 
-    for src in WOO:
+    for src in DAUNT:
         print(f"  - {src['store']} ({src['city']}): {src['url']}")
         try:
-            got = crawl_woocommerce(src)
+            got = crawl_daunt(src)
             print(f"    → {len(got)}건")
             all_books.extend(got)
         except Exception as e:
@@ -170,7 +145,7 @@ def main():
     for b in all_books:
         b["cover"] = b.get("store_cover", "")
 
-    expected = [(s["store"], s["section"]) for s in SHOPIFY + WOO]
+    expected = [(s["store"], s["section"]) for s in SHOPIFY + DAUNT]
     store.save(
         "overseas_books",
         "__OVERSEAS_BOOKS_DATA__",
