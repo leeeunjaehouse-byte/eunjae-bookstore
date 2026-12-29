@@ -1,5 +1,5 @@
 window.__INDIE_BOOKS_DATA__ = {
-  "updated_at": "2026-12-29T09:39:19.191436+09:00",
+  "updated_at": "2026-12-29T09:41:09.933795+09:00",
   "today": "2026-12-29",
   "books": [
     {
@@ -1389,15 +1389,6 @@ window.__INDIE_BOOKS_DATA__ = {
       "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%9D%B4%EB%8B%A4%2C%20%E3%80%8E%EB%82%B4%20%EC%86%90%EC%9C%BC%EB%A1%9C%2C%20%EC%B9%98%EC%95%99%EB%A7%88%EC%9D%B4%E3%80%8F%28%EC%B9%9C%ED%95%84%20%EC%82%AC%EC%9D%B8%EB%B3%B8%29"
     },
     {
-      "title": "박희연님 개인결제창입니다",
-      "store": "사적인서점",
-      "section": "사적인 베스트·추천",
-      "store_link": "https://www.sajeokin-bookshop.com/product/박희연님-개인결제창입니다/3072/category/42/display/1/",
-      "store_cover": "https://www.sajeokin-bookshop.com/web/product/medium/202611/293683f1e873a64514c29e15569741c6.jpg",
-      "cover": "https://www.sajeokin-bookshop.com/web/product/medium/202611/293683f1e873a64514c29e15569741c6.jpg",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EB%B0%95%ED%9D%AC%EC%97%B0%EB%8B%98%20%EA%B0%9C%EC%9D%B8%EA%B2%B0%EC%A0%9C%EC%B0%BD%EC%9E%85%EB%8B%88%EB%8B%A4"
-    },
-    {
       "title": "2027 달실 월력집 : 달바람(2027일력/달력)",
       "store": "사적인서점",
       "section": "사적인 베스트·추천",
@@ -2268,7 +2259,7 @@ window.__INDIE_BOOKS_DATA__ = {
     }
   ],
   "errors": [],
-  "total": 236,
+  "total": 235,
   "stores_attempted": [
     "유어마인드",
     "소심한책방",
