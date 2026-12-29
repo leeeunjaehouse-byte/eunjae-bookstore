@@ -28,30 +28,5 @@ jobs:
 
       - run: pip install --quiet -r crawler/requirements.txt
 
-      - name: 국내 서점 수집
-        id: indie
-        continue-on-error: true
-        run: python crawler/indie_crawler.py
-
-      - name: 해외 서점 수집
-        id: overseas
-        continue-on-error: true
-        run: python crawler/overseas_crawler.py
-
-      - name: 결과 요약
-        run: git diff --stat; python -c "import json;[print(json.dumps(b,ensure_ascii=False)) for f in ('indie_books','overseas_books') for b in {x['store']+x['section']:x for x in json.load(open(f'data/{f}.json'))['books']}.values()]"
-
-      - name: 저장
-        if: github.ref == 'refs/heads/main'
-        run: |
-          git config user.name "eunjae-bookstore bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data
-          git diff --cached --quiet && exit 0
-          git commit -m "auto: $(date +%Y-%m-%d) 국내·해외 신간 자동 갱신"
-          git push
-
-      - name: 실패 확인
-        run: |
-          python crawler/store.py
-          [ "${{ steps.indie.outcome }}" = success ] && [ "${{ steps.overseas.outcome }}" = success ]
+      - name: 진단
+        run: python crawler/diagnose.py
