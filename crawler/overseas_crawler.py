@@ -20,8 +20,9 @@ urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 KST = timezone(timedelta(hours=9))
 TODAY = datetime.now(KST).strftime("%Y-%m-%d")
 
+# 자기 이름을 밝힌다. 브라우저인 척하면 Cafe24 서점이 보안 확인 화면을 준다.
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+    "User-Agent": "eunjae-bookstore/1.0 (+https://book.lee-eunjae.com)",
     "Accept-Language": "en-US,en;q=0.9",
 }
 
