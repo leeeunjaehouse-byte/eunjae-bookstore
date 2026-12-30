@@ -1,7 +1,62 @@
 window.__OVERSEAS_BOOKS_DATA__ = {
-  "updated_at": "2026-12-30T08:18:53.675053+09:00",
-  "today": "2026-12-30",
+  "updated_at": "2026-12-31T07:30:52.580392+09:00",
+  "today": "2026-12-31",
   "books": [
+    {
+      "title": "Go Out #207 Jan. 2027",
+      "store": "Do you read me?!",
+      "city": "베를린",
+      "section": "잡지·아트북",
+      "author": "Sanei Shobo",
+      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44603-Go-Out-_207-Jan.-2027.jpg?v=1798627810",
+      "store_link": "https://www.doyoureadme.de/products/go-out-207-jan-2027",
+      "published_at": "2026-12-30T12:07:46+01:00",
+      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44603-Go-Out-_207-Jan.-2027.jpg?v=1798627810"
+    },
+    {
+      "title": "Homestorys: Das Wohnen der Anderen - Christian Demand",
+      "store": "Do you read me?!",
+      "city": "베를린",
+      "section": "잡지·아트북",
+      "author": "Spector Books",
+      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44611-Homestorys--Das-Wohnen-der-Anderen---Christian-Demand.jpg?v=1798627810",
+      "store_link": "https://www.doyoureadme.de/products/homestorys-das-wohnen-der-anderen-christian-demand",
+      "published_at": "2026-12-30T12:03:25+01:00",
+      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44611-Homestorys--Das-Wohnen-der-Anderen---Christian-Demand.jpg?v=1798627810"
+    },
+    {
+      "title": "Memories of the Moon Age - Lukas Feireiss (2. Edition)",
+      "store": "Do you read me?!",
+      "city": "베를린",
+      "section": "잡지·아트북",
+      "author": "Spector Books",
+      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44610-Memories-of-the-Moon-Age---Lukas-Feireiss-_2.-Edition.jpg?v=1798627810",
+      "store_link": "https://www.doyoureadme.de/products/memories-of-the-moon-age-lukas-feireiss-2-edition",
+      "published_at": "2026-12-30T12:01:48+01:00",
+      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44610-Memories-of-the-Moon-Age---Lukas-Feireiss-_2.-Edition.jpg?v=1798627810"
+    },
+    {
+      "title": "Spike Art #90 - The Year in Review 2026",
+      "store": "Do you read me?!",
+      "city": "베를린",
+      "section": "잡지·아트북",
+      "author": "Spike Art",
+      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44594-Spike-Art-_90---The-Year-in-Review-2026.jpg?v=1798627810",
+      "store_link": "https://www.doyoureadme.de/products/spike-art-90-the-year-in-review-2026",
+      "published_at": "2026-12-30T12:01:23+01:00",
+      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44594-Spike-Art-_90---The-Year-in-Review-2026.jpg?v=1798627810"
+    },
+    {
+      "title": "The Truth & Other Lies Tarot Deck - SuperBlast",
+      "store": "Do you read me?!",
+      "city": "베를린",
+      "section": "잡지·아트북",
+      "author": "Superblast",
+      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44614-The-Truth-_-Other-Lies-Tarot-Deck---SuperBlast.jpg?v=1798627809",
+      "store_link": "https://www.doyoureadme.de/products/the-truth-other-lies-tarot-deck-superblast",
+      "published_at": "2026-12-30T11:14:53+01:00",
+      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44614-The-Truth-_-Other-Lies-Tarot-Deck---SuperBlast.jpg?v=1798627809"
+    },
     {
       "title": "Accommodating Spaces: Adaptive Architecture of 40 Mosques in Berlin",
       "store": "Do you read me?!",
@@ -166,61 +221,6 @@ window.__OVERSEAS_BOOKS_DATA__ = {
       "store_link": "https://www.doyoureadme.de/products/casa-brutus-321-jan-2027",
       "published_at": "2026-12-29T12:41:40+01:00",
       "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44606-Casa-Brutus-_321-Jan.-2027.jpg?v=1798544138"
-    },
-    {
-      "title": "Real Review #19/#20 Winter 2026",
-      "store": "Do you read me?!",
-      "city": "베를린",
-      "section": "잡지·아트북",
-      "author": "Real Review",
-      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44596-Real-Review-_19-_20-Winter-2026.jpg?v=1798544207",
-      "store_link": "https://www.doyoureadme.de/products/real-review-19-20-winter-2026",
-      "published_at": "2026-12-29T12:41:25+01:00",
-      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44596-Real-Review-_19-_20-Winter-2026.jpg?v=1798544207"
-    },
-    {
-      "title": "Made in Japan: Generations",
-      "store": "Do you read me?!",
-      "city": "베를린",
-      "section": "잡지·아트북",
-      "author": "Victionary",
-      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44601-Made-in-Japan--Generations.jpg?v=1798544137",
-      "store_link": "https://www.doyoureadme.de/products/made-in-japan-generations",
-      "published_at": "2026-12-28T12:32:48+01:00",
-      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44601-Made-in-Japan--Generations.jpg?v=1798544137"
-    },
-    {
-      "title": "Fem Pub: Cold Type, Hot Politics 1960-1990",
-      "store": "Do you read me?!",
-      "city": "베를린",
-      "section": "잡지·아트북",
-      "author": "Bikini Books",
-      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44599-Fem-Pub--Cold-Type_-Hot-Politics-1960-1990.jpg?v=1798544138",
-      "store_link": "https://www.doyoureadme.de/products/fem-pub-cold-type-hot-politics-1960-1990",
-      "published_at": "2026-12-28T11:46:11+01:00",
-      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44599-Fem-Pub--Cold-Type_-Hot-Politics-1960-1990.jpg?v=1798544138"
-    },
-    {
-      "title": "French Fries #12 A/W 2026",
-      "store": "Do you read me?!",
-      "city": "베를린",
-      "section": "잡지·아트북",
-      "author": "French Fries",
-      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44574-French-Fries-12-AW-2026-1.jpg?v=1797949541",
-      "store_link": "https://www.doyoureadme.de/products/french-fries-12-a-w-2026",
-      "published_at": "2026-12-22T15:50:33+01:00",
-      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44574-French-Fries-12-AW-2026-1.jpg?v=1797949541"
-    },
-    {
-      "title": "Serviette #9 2026 - Food Is War/Food Is Peace",
-      "store": "Do you read me?!",
-      "city": "베를린",
-      "section": "잡지·아트북",
-      "author": "Serviette Magazine",
-      "store_cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44572-Serviette-9-2026_Food-Is-War-Food-Is-Peace-1.jpg?v=1797949541",
-      "store_link": "https://www.doyoureadme.de/products/serviette-9-2026-food-is-war-food-is-peace",
-      "published_at": "2026-12-22T15:50:33+01:00",
-      "cover": "https://cdn.shopify.com/s/files/1/0726/7500/0664/files/44572-Serviette-9-2026_Food-Is-War-Food-Is-Peace-1.jpg?v=1797949541"
     },
     {
       "title": "Selfdesign?/Autoprogettazione?",
@@ -443,6 +443,17 @@ window.__OVERSEAS_BOOKS_DATA__ = {
       "cover": "https://cdn.shopify.com/s/files/1/0221/7340/files/Major-Arcana-v2-600x730.jpg?v=1713713074"
     },
     {
+      "title": "Interview #570",
+      "store": "Magma Books",
+      "city": "런던",
+      "section": "디자인·아트",
+      "author": "Different than Magma",
+      "store_cover": "https://cdn.shopify.com/s/files/1/0285/4760/files/Screenshot_2026-12-30_110058.png?v=1798628929",
+      "store_link": "https://magmabooks.com/products/interview-569-copy",
+      "published_at": "2026-12-30T11:10:54+00:00",
+      "cover": "https://cdn.shopify.com/s/files/1/0285/4760/files/Screenshot_2026-12-30_110058.png?v=1798628929"
+    },
+    {
       "title": "The Egg Game",
       "store": "Magma Books",
       "city": "런던",
@@ -606,17 +617,6 @@ window.__OVERSEAS_BOOKS_DATA__ = {
       "store_link": "https://magmabooks.com/products/heartbreaker-snoopy-sticker",
       "published_at": "2026-12-22T11:22:25+00:00",
       "cover": "https://cdn.shopify.com/s/files/1/0285/4760/files/Screenshot2025-06-17at14-26-26Single_Peanuts_Heartbreaker.png_PNGImage900x900pixels_Scaled_99.png?v=1750167078"
-    },
-    {
-      "title": "What Cats Want",
-      "store": "Magma Books",
-      "city": "런던",
-      "section": "디자인·아트",
-      "author": "Different than Magma",
-      "store_cover": "https://cdn.shopify.com/s/files/1/0285/4760/products/81QyzOFYYXL.jpg?v=1636630311",
-      "store_link": "https://magmabooks.com/products/what-cats-want",
-      "published_at": "2026-12-22T10:55:38+00:00",
-      "cover": "https://cdn.shopify.com/s/files/1/0285/4760/products/81QyzOFYYXL.jpg?v=1636630311"
     },
     {
       "title": "The Occult Almanac",
@@ -1494,5 +1494,7 @@ window.__OVERSEAS_BOOKS_DATA__ = {
     "Gestalten",
     "Daunt Books"
   ],
-  "stale": {}
+  "stale": {
+    "Daunt Books/문학·신간": "2026-12-30"
+  }
 };

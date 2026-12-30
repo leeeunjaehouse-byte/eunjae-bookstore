@@ -1,7 +1,16 @@
 {
-  "updated_at": "2026-12-30T08:18:47.581619+09:00",
-  "today": "2026-12-30",
+  "updated_at": "2026-12-31T07:30:46.506060+09:00",
+  "today": "2026-12-31",
   "books": [
+    {
+      "title": "오월의 종: 나의 마지막 빵집 · 김종유, 정웅, 오상희, 강민구",
+      "store": "유어마인드",
+      "section": "BOOKS",
+      "store_link": "https://www.your-mind.com/product/오월의-종-나의-마지막-빵집-·-김종유-정웅-오상희-강민구/6254/category/27/display/1/",
+      "store_cover": "https://www.your-mind.com/web/product/big/202612/914fd2d4a8cfc774f2b09caa1b09cd99.png",
+      "cover": "https://www.your-mind.com/web/product/big/202612/914fd2d4a8cfc774f2b09caa1b09cd99.png",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%98%A4%EC%9B%94%EC%9D%98%20%EC%A2%85%3A%20%EB%82%98%EC%9D%98%20%EB%A7%88%EC%A7%80%EB%A7%89%20%EB%B9%B5%EC%A7%91%20%C2%B7%20%EA%B9%80%EC%A2%85%EC%9C%A0%2C%20%EC%A0%95%EC%9B%85%2C%20%EC%98%A4%EC%83%81%ED%9D%AC%2C%20%EA%B0%95%EB%AF%BC%EA%B5%AC"
+    },
     {
       "title": "근무 중 하품하기 Hapum On Duty · 마사진영",
       "store": "유어마인드",
@@ -210,6 +219,15 @@
       "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%5B%EC%9E%AC%EC%9E%85%EA%B3%A0%5D%20The%20architecture%20of%20Life%20%3A%20%EC%82%B6%EC%9D%98%20%EA%B1%B4%EC%B6%95%20%C2%B7%20%EC%9D%B4%ED%95%98%EC%97%AC%EB%B0%B1"
     },
     {
+      "title": "[3차 입고] 면이 선이 된다는 사실만으로 · 이규태",
+      "store": "유어마인드",
+      "section": "BOOKS",
+      "store_link": "https://www.your-mind.com/product/3차-입고-면이-선이-된다는-사실만으로-·-이규태/6212/category/27/display/1/",
+      "store_cover": "https://www.your-mind.com/web/product/big/202611/3e3990cf5d114c656722621b4703a62e.png",
+      "cover": "https://www.your-mind.com/web/product/big/202611/3e3990cf5d114c656722621b4703a62e.png",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%5B3%EC%B0%A8%20%EC%9E%85%EA%B3%A0%5D%20%EB%A9%B4%EC%9D%B4%20%EC%84%A0%EC%9D%B4%20%EB%90%9C%EB%8B%A4%EB%8A%94%20%EC%82%AC%EC%8B%A4%EB%A7%8C%EC%9C%BC%EB%A1%9C%20%C2%B7%20%EC%9D%B4%EA%B7%9C%ED%83%9C"
+    },
+    {
       "title": "[재입고] 유령이 보이거든 · 넬슨 로이드, 세이빈 베어링굴드, 루스 매키너리 스튜어트, 엘리아 윌킨슨 피티, 리처드 미들턴, 프란츠 카프카, 아나톨 프랑스, 버지니아 울프",
       "store": "유어마인드",
       "section": "BOOKS",
@@ -253,24 +271,6 @@
       "store_cover": "https://www.your-mind.com/web/product/big/202611/b615ee1d0b3767220adea33ca543a2a8.png",
       "cover": "https://www.your-mind.com/web/product/big/202611/b615ee1d0b3767220adea33ca543a2a8.png",
       "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=99%20COVERS%20%C2%B7%20%EC%9C%A0%EC%96%B4%EB%A7%88%EC%9D%B8%EB%93%9C"
-    },
-    {
-      "title": "[3차 입고] 먹는다의 디자인 : 식경험 디자이너의 생각과 일(리커버판) · 강은경",
-      "store": "유어마인드",
-      "section": "BOOKS",
-      "store_link": "https://www.your-mind.com/product/3차-입고-먹는다의-디자인-식경험-디자이너의-생각과-일리커버판-·-강은경/6201/category/27/display/1/",
-      "store_cover": "https://www.your-mind.com/web/product/big/202610/0d590ea22a422e9a38eaf6a3fe4b1aa3.png",
-      "cover": "https://www.your-mind.com/web/product/big/202610/0d590ea22a422e9a38eaf6a3fe4b1aa3.png",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%5B3%EC%B0%A8%20%EC%9E%85%EA%B3%A0%5D%20%EB%A8%B9%EB%8A%94%EB%8B%A4%EC%9D%98%20%EB%94%94%EC%9E%90%EC%9D%B8%20%3A%20%EC%8B%9D%EA%B2%BD%ED%97%98%20%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88%EC%9D%98%20%EC%83%9D%EA%B0%81%EA%B3%BC%20%EC%9D%BC%28%EB%A6%AC%EC%BB%A4%EB%B2%84%ED%8C%90%29%20%C2%B7%20%EA%B0%95%EC%9D%80%EA%B2%BD"
-    },
-    {
-      "title": "[재입고] 소리 지도 · 미하엘라 피저, 아이작 유엔",
-      "store": "유어마인드",
-      "section": "BOOKS",
-      "store_link": "https://www.your-mind.com/product/재입고-소리-지도-·-미하엘라-피저-아이작-유엔/6200/category/27/display/1/",
-      "store_cover": "https://www.your-mind.com/web/product/big/202610/e761268ab0956e2b114e3d4787002f38.png",
-      "cover": "https://www.your-mind.com/web/product/big/202610/e761268ab0956e2b114e3d4787002f38.png",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%5B%EC%9E%AC%EC%9E%85%EA%B3%A0%5D%20%EC%86%8C%EB%A6%AC%20%EC%A7%80%EB%8F%84%20%C2%B7%20%EB%AF%B8%ED%95%98%EC%97%98%EB%9D%BC%20%ED%94%BC%EC%A0%80%2C%20%EC%95%84%EC%9D%B4%EC%9E%91%20%EC%9C%A0%EC%97%94"
     },
     {
       "title": "[예약판매] 내 기분 먼저 패키지",
@@ -1533,6 +1533,15 @@
       "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%9D%B4%EC%83%81%2C%20%E3%80%8E%EB%82%A0%EA%B0%9C%E3%80%8F%EC%9C%84%ED%94%BD%20%ED%81%B4%EB%9E%98%EC%8B%9D%28%EC%82%AC%EC%9D%80%ED%92%88%20%EC%A6%9D%EC%A0%95%29"
     },
     {
+      "title": "비인간과 예술: 인간 너머의 미학을 향하여",
+      "store": "더북소사이어티",
+      "section": "큐레이션",
+      "store_link": "https://thebooksociety.org/shop_view/?idx=1351",
+      "store_cover": "https://cdn-optimized.imweb.me/upload/S2021011413c7a0132b914/6cc6ee5a14a70.jpg?w=800",
+      "cover": "https://cdn-optimized.imweb.me/upload/S2021011413c7a0132b914/6cc6ee5a14a70.jpg?w=800",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EB%B9%84%EC%9D%B8%EA%B0%84%EA%B3%BC%20%EC%98%88%EC%88%A0%3A%20%EC%9D%B8%EA%B0%84%20%EB%84%88%EB%A8%B8%EC%9D%98%20%EB%AF%B8%ED%95%99%EC%9D%84%20%ED%96%A5%ED%95%98%EC%97%AC"
+    },
+    {
       "title": "EUROPE ENDLESS",
       "store": "더북소사이어티",
       "section": "큐레이션",
@@ -1792,15 +1801,6 @@
       "store_cover": "https://cdn-optimized.imweb.me/upload/S2021011413c7a0132b914/546f390e91cfd.jpg?w=800",
       "cover": "https://cdn-optimized.imweb.me/upload/S2021011413c7a0132b914/546f390e91cfd.jpg?w=800",
       "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%B1%85%20%EB%A7%8C%EB%93%A4%EA%B8%B0%EB%9D%BC%EB%8A%94%20%EC%83%88%EB%A1%9C%EC%9A%B4%20%EC%98%88%EC%88%A0"
-    },
-    {
-      "title": "Do or DIY",
-      "store": "더북소사이어티",
-      "section": "큐레이션",
-      "store_link": "https://thebooksociety.org/shop_view/?idx=1323",
-      "store_cover": "https://cdn-optimized.imweb.me/upload/S2021011413c7a0132b914/b3cf42f71d979.jpg?w=800",
-      "cover": "https://cdn-optimized.imweb.me/upload/S2021011413c7a0132b914/b3cf42f71d979.jpg?w=800",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=Do%20or%20DIY"
     },
     {
       "title": "모호한 마음에 이름 붙이기",
