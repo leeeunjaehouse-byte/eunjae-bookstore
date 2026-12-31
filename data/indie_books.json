@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T07:30:46.506060+09:00",
-  "today": "2026-12-31",
+  "updated_at": "2027-01-01T07:15:11.716547+09:00",
+  "today": "2027-01-01",
   "books": [
     {
       "title": "오월의 종: 나의 마지막 빵집 · 김종유, 정웅, 오상희, 강민구",
@@ -1533,6 +1533,15 @@
       "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%9D%B4%EC%83%81%2C%20%E3%80%8E%EB%82%A0%EA%B0%9C%E3%80%8F%EC%9C%84%ED%94%BD%20%ED%81%B4%EB%9E%98%EC%8B%9D%28%EC%82%AC%EC%9D%80%ED%92%88%20%EC%A6%9D%EC%A0%95%29"
     },
     {
+      "title": "Sasa[44] 애뉴얼 리포트 2025",
+      "store": "더북소사이어티",
+      "section": "큐레이션",
+      "store_link": "https://thebooksociety.org/shop_view/?idx=1352",
+      "store_cover": "https://cdn-optimized.imweb.me/upload/S2021011413c7a0132b914/064ceab61472e.jpg?w=800",
+      "cover": "https://cdn-optimized.imweb.me/upload/S2021011413c7a0132b914/064ceab61472e.jpg?w=800",
+      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=Sasa%5B44%5D%20%EC%95%A0%EB%89%B4%EC%96%BC%20%EB%A6%AC%ED%8F%AC%ED%8A%B8%202025"
+    },
+    {
       "title": "비인간과 예술: 인간 너머의 미학을 향하여",
       "store": "더북소사이어티",
       "section": "큐레이션",
@@ -1792,15 +1801,6 @@
       "store_cover": "https://cdn-optimized.imweb.me/upload/S2021011413c7a0132b914/2ad2d1df687f1.jpg?w=800",
       "cover": "https://cdn-optimized.imweb.me/upload/S2021011413c7a0132b914/2ad2d1df687f1.jpg?w=800",
       "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EB%8D%94%EB%B6%81%EC%86%8C%EC%82%AC%EC%9D%B4%EC%96%B4%ED%8B%B0%20%EB%B8%94%EB%9E%99%20%EB%A1%9C%EA%B3%A0%20%EA%B0%80%EB%B0%A9"
-    },
-    {
-      "title": "책 만들기라는 새로운 예술",
-      "store": "더북소사이어티",
-      "section": "큐레이션",
-      "store_link": "https://thebooksociety.org/shop_view/?idx=1324",
-      "store_cover": "https://cdn-optimized.imweb.me/upload/S2021011413c7a0132b914/546f390e91cfd.jpg?w=800",
-      "cover": "https://cdn-optimized.imweb.me/upload/S2021011413c7a0132b914/546f390e91cfd.jpg?w=800",
-      "aladin_search": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord=%EC%B1%85%20%EB%A7%8C%EB%93%A4%EA%B8%B0%EB%9D%BC%EB%8A%94%20%EC%83%88%EB%A1%9C%EC%9A%B4%20%EC%98%88%EC%88%A0"
     },
     {
       "title": "모호한 마음에 이름 붙이기",

@@ -1,6 +1,6 @@
 window.__OVERSEAS_BOOKS_DATA__ = {
-  "updated_at": "2026-12-31T07:30:52.580392+09:00",
-  "today": "2026-12-31",
+  "updated_at": "2027-01-01T07:15:18.093834+09:00",
+  "today": "2027-01-01",
   "books": [
     {
       "title": "Go Out #207 Jan. 2027",
@@ -1494,7 +1494,5 @@ window.__OVERSEAS_BOOKS_DATA__ = {
     "Gestalten",
     "Daunt Books"
   ],
-  "stale": {
-    "Daunt Books/문학·신간": "2026-12-30"
-  }
+  "stale": {}
 };
